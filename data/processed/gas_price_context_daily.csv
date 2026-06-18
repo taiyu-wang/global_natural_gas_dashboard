@@ -1,0 +1,831 @@
+period,signal,marker,contract,value_usd_mmbtu,unit,status,source,source_notes
+2021-05-14,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.047,$/MMBtu,derived,EIA,
+2021-05-14,Henry Hub front-month,Henry Hub,front_month,2.958,$/MMBtu,available,EIA,
+2021-05-14,Henry Hub spot,Henry Hub,spot,2.93,$/MMBtu,available,EIA,
+2021-05-14,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-05-21,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.071,$/MMBtu,derived,EIA,
+2021-05-21,Henry Hub front-month,Henry Hub,front_month,2.983,$/MMBtu,available,EIA,
+2021-05-21,Henry Hub spot,Henry Hub,spot,2.91,$/MMBtu,available,EIA,
+2021-05-21,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-05-28,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.058,$/MMBtu,derived,EIA,
+2021-05-28,Henry Hub front-month,Henry Hub,front_month,2.945,$/MMBtu,available,EIA,
+2021-05-28,Henry Hub spot,Henry Hub,spot,2.86,$/MMBtu,available,EIA,
+2021-05-28,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-06-04,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.028,$/MMBtu,derived,EIA,
+2021-06-04,Henry Hub front-month,Henry Hub,front_month,3.079,$/MMBtu,available,EIA,
+2021-06-04,Henry Hub spot,Henry Hub,spot,3.03,$/MMBtu,available,EIA,
+2021-06-04,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-06-11,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.027,$/MMBtu,derived,EIA,
+2021-06-11,Henry Hub front-month,Henry Hub,front_month,3.154,$/MMBtu,available,EIA,
+2021-06-11,Henry Hub spot,Henry Hub,spot,3.12,$/MMBtu,available,EIA,
+2021-06-11,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-06-18,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.022,$/MMBtu,derived,EIA,
+2021-06-18,Henry Hub front-month,Henry Hub,front_month,3.262,$/MMBtu,available,EIA,
+2021-06-18,Henry Hub spot,Henry Hub,spot,3.28,$/MMBtu,available,EIA,
+2021-06-18,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-06-25,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.014,$/MMBtu,derived,EIA,
+2021-06-25,Henry Hub front-month,Henry Hub,front_month,3.339,$/MMBtu,available,EIA,
+2021-06-25,Henry Hub spot,Henry Hub,spot,3.28,$/MMBtu,available,EIA,
+2021-06-25,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-07-02,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.002,$/MMBtu,derived,EIA,
+2021-07-02,Henry Hub front-month,Henry Hub,front_month,3.652,$/MMBtu,available,EIA,
+2021-07-02,Henry Hub spot,Henry Hub,spot,3.72,$/MMBtu,available,EIA,
+2021-07-02,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-07-09,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.033,$/MMBtu,derived,EIA,
+2021-07-09,Henry Hub front-month,Henry Hub,front_month,3.649,$/MMBtu,available,EIA,
+2021-07-09,Henry Hub spot,Henry Hub,spot,3.65,$/MMBtu,available,EIA,
+2021-07-09,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-07-16,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.055,$/MMBtu,derived,EIA,
+2021-07-16,Henry Hub front-month,Henry Hub,front_month,3.679,$/MMBtu,available,EIA,
+2021-07-16,Henry Hub spot,Henry Hub,spot,3.73,$/MMBtu,available,EIA,
+2021-07-16,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-07-23,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.032,$/MMBtu,derived,EIA,
+2021-07-23,Henry Hub front-month,Henry Hub,front_month,3.935,$/MMBtu,available,EIA,
+2021-07-23,Henry Hub spot,Henry Hub,spot,3.93,$/MMBtu,available,EIA,
+2021-07-23,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-07-30,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.076,$/MMBtu,derived,EIA,
+2021-07-30,Henry Hub front-month,Henry Hub,front_month,4.018,$/MMBtu,available,EIA,
+2021-07-30,Henry Hub spot,Henry Hub,spot,4.06,$/MMBtu,available,EIA,
+2021-07-30,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-08-06,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.171,$/MMBtu,derived,EIA,
+2021-08-06,Henry Hub front-month,Henry Hub,front_month,4.08,$/MMBtu,available,EIA,
+2021-08-06,Henry Hub spot,Henry Hub,spot,4.15,$/MMBtu,available,EIA,
+2021-08-06,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-08-13,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.2,$/MMBtu,derived,EIA,
+2021-08-13,Henry Hub front-month,Henry Hub,front_month,4.0,$/MMBtu,available,EIA,
+2021-08-13,Henry Hub spot,Henry Hub,spot,4.1,$/MMBtu,available,EIA,
+2021-08-13,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-08-20,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.199,$/MMBtu,derived,EIA,
+2021-08-20,Henry Hub front-month,Henry Hub,front_month,3.863,$/MMBtu,available,EIA,
+2021-08-20,Henry Hub spot,Henry Hub,spot,3.9,$/MMBtu,available,EIA,
+2021-08-20,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-08-27,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.182,$/MMBtu,derived,EIA,
+2021-08-27,Henry Hub front-month,Henry Hub,front_month,4.058,$/MMBtu,available,EIA,
+2021-08-27,Henry Hub spot,Henry Hub,spot,4.07,$/MMBtu,available,EIA,
+2021-08-27,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-09-03,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.189,$/MMBtu,derived,EIA,
+2021-09-03,Henry Hub front-month,Henry Hub,front_month,4.53,$/MMBtu,available,EIA,
+2021-09-03,Henry Hub spot,Henry Hub,spot,4.49,$/MMBtu,available,EIA,
+2021-09-03,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-09-10,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.19,$/MMBtu,derived,EIA,
+2021-09-10,Henry Hub front-month,Henry Hub,front_month,4.863,$/MMBtu,available,EIA,
+2021-09-10,Henry Hub spot,Henry Hub,spot,4.87,$/MMBtu,available,EIA,
+2021-09-10,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-09-17,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.215,$/MMBtu,derived,EIA,
+2021-09-17,Henry Hub front-month,Henry Hub,front_month,5.278,$/MMBtu,available,EIA,
+2021-09-17,Henry Hub spot,Henry Hub,spot,5.42,$/MMBtu,available,EIA,
+2021-09-17,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-09-24,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.236,$/MMBtu,derived,EIA,
+2021-09-24,Henry Hub front-month,Henry Hub,front_month,4.942,$/MMBtu,available,EIA,
+2021-09-24,Henry Hub spot,Henry Hub,spot,5.03,$/MMBtu,available,EIA,
+2021-09-24,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-10-01,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.142,$/MMBtu,derived,EIA,
+2021-10-01,Henry Hub front-month,Henry Hub,front_month,5.702,$/MMBtu,available,EIA,
+2021-10-01,Henry Hub spot,Henry Hub,spot,5.68,$/MMBtu,available,EIA,
+2021-10-01,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-10-08,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.119,$/MMBtu,derived,EIA,
+2021-10-08,Henry Hub front-month,Henry Hub,front_month,5.799,$/MMBtu,available,EIA,
+2021-10-08,Henry Hub spot,Henry Hub,spot,5.87,$/MMBtu,available,EIA,
+2021-10-08,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-10-15,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.166,$/MMBtu,derived,EIA,
+2021-10-15,Henry Hub front-month,Henry Hub,front_month,5.548,$/MMBtu,available,EIA,
+2021-10-15,Henry Hub spot,Henry Hub,spot,5.54,$/MMBtu,available,EIA,
+2021-10-15,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-10-22,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.263,$/MMBtu,derived,EIA,
+2021-10-22,Henry Hub front-month,Henry Hub,front_month,5.128,$/MMBtu,available,EIA,
+2021-10-22,Henry Hub spot,Henry Hub,spot,4.95,$/MMBtu,available,EIA,
+2021-10-22,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-10-29,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.091,$/MMBtu,derived,EIA,
+2021-10-29,Henry Hub front-month,Henry Hub,front_month,5.838,$/MMBtu,available,EIA,
+2021-10-29,Henry Hub spot,Henry Hub,spot,5.68,$/MMBtu,available,EIA,
+2021-10-29,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-11-05,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.339,$/MMBtu,derived,EIA,
+2021-11-05,Henry Hub front-month,Henry Hub,front_month,5.526,$/MMBtu,available,EIA,
+2021-11-05,Henry Hub spot,Henry Hub,spot,5.48,$/MMBtu,available,EIA,
+2021-11-05,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-11-12,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.315,$/MMBtu,derived,EIA,
+2021-11-12,Henry Hub front-month,Henry Hub,front_month,5.045,$/MMBtu,available,EIA,
+2021-11-12,Henry Hub spot,Henry Hub,spot,4.99,$/MMBtu,available,EIA,
+2021-11-12,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-11-19,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.264,$/MMBtu,derived,EIA,
+2021-11-19,Henry Hub front-month,Henry Hub,front_month,4.995,$/MMBtu,available,EIA,
+2021-11-19,Henry Hub spot,Henry Hub,spot,4.91,$/MMBtu,available,EIA,
+2021-11-19,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-11-26,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.255,$/MMBtu,derived,EIA,
+2021-11-26,Henry Hub front-month,Henry Hub,front_month,4.941,$/MMBtu,available,EIA,
+2021-11-26,Henry Hub spot,Henry Hub,spot,4.9,$/MMBtu,available,EIA,
+2021-11-26,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-12-03,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.522,$/MMBtu,derived,EIA,
+2021-12-03,Henry Hub front-month,Henry Hub,front_month,4.373,$/MMBtu,available,EIA,
+2021-12-03,Henry Hub spot,Henry Hub,spot,4.32,$/MMBtu,available,EIA,
+2021-12-03,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-12-10,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.214,$/MMBtu,derived,EIA,
+2021-12-10,Henry Hub front-month,Henry Hub,front_month,3.784,$/MMBtu,available,EIA,
+2021-12-10,Henry Hub spot,Henry Hub,spot,3.68,$/MMBtu,available,EIA,
+2021-12-10,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-12-17,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.197,$/MMBtu,derived,EIA,
+2021-12-17,Henry Hub front-month,Henry Hub,front_month,3.76,$/MMBtu,available,EIA,
+2021-12-17,Henry Hub spot,Henry Hub,spot,3.78,$/MMBtu,available,EIA,
+2021-12-17,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-12-24,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.275,$/MMBtu,derived,EIA,
+2021-12-24,Henry Hub front-month,Henry Hub,front_month,3.853,$/MMBtu,available,EIA,
+2021-12-24,Henry Hub spot,Henry Hub,spot,3.85,$/MMBtu,available,EIA,
+2021-12-24,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2021-12-31,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.288,$/MMBtu,derived,EIA,
+2021-12-31,Henry Hub front-month,Henry Hub,front_month,3.886,$/MMBtu,available,EIA,
+2021-12-31,Henry Hub spot,Henry Hub,spot,3.57,$/MMBtu,available,EIA,
+2021-12-31,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-01-07,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.18,$/MMBtu,derived,EIA,
+2022-01-07,Henry Hub front-month,Henry Hub,front_month,3.828,$/MMBtu,available,EIA,
+2022-01-07,Henry Hub spot,Henry Hub,spot,3.8,$/MMBtu,available,EIA,
+2022-01-07,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-01-14,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.383,$/MMBtu,derived,EIA,
+2022-01-14,Henry Hub front-month,Henry Hub,front_month,4.343,$/MMBtu,available,EIA,
+2022-01-14,Henry Hub spot,Henry Hub,spot,4.42,$/MMBtu,available,EIA,
+2022-01-14,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-01-21,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.193,$/MMBtu,derived,EIA,
+2022-01-21,Henry Hub front-month,Henry Hub,front_month,4.029,$/MMBtu,available,EIA,
+2022-01-21,Henry Hub spot,Henry Hub,spot,4.5,$/MMBtu,available,EIA,
+2022-01-21,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-01-28,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.533,$/MMBtu,derived,EIA,
+2022-01-28,Henry Hub front-month,Henry Hub,front_month,4.652,$/MMBtu,available,EIA,
+2022-01-28,Henry Hub spot,Henry Hub,spot,4.6,$/MMBtu,available,EIA,
+2022-01-28,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-02-04,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.179,$/MMBtu,derived,EIA,
+2022-02-04,Henry Hub front-month,Henry Hub,front_month,4.917,$/MMBtu,available,EIA,
+2022-02-04,Henry Hub spot,Henry Hub,spot,5.78,$/MMBtu,available,EIA,
+2022-02-04,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-02-11,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.056,$/MMBtu,derived,EIA,
+2022-02-11,Henry Hub front-month,Henry Hub,front_month,4.078,$/MMBtu,available,EIA,
+2022-02-11,Henry Hub spot,Henry Hub,spot,4.19,$/MMBtu,available,EIA,
+2022-02-11,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-02-18,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.004,$/MMBtu,derived,EIA,
+2022-02-18,Henry Hub front-month,Henry Hub,front_month,4.427,$/MMBtu,available,EIA,
+2022-02-18,Henry Hub spot,Henry Hub,spot,4.39,$/MMBtu,available,EIA,
+2022-02-18,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-02-25,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.073,$/MMBtu,derived,EIA,
+2022-02-25,Henry Hub front-month,Henry Hub,front_month,4.54,$/MMBtu,available,EIA,
+2022-02-25,Henry Hub spot,Henry Hub,spot,4.62,$/MMBtu,available,EIA,
+2022-02-25,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-03-04,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.106,$/MMBtu,derived,EIA,
+2022-03-04,Henry Hub front-month,Henry Hub,front_month,4.695,$/MMBtu,available,EIA,
+2022-03-04,Henry Hub spot,Henry Hub,spot,4.57,$/MMBtu,available,EIA,
+2022-03-04,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-03-11,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.142,$/MMBtu,derived,EIA,
+2022-03-11,Henry Hub front-month,Henry Hub,front_month,4.648,$/MMBtu,available,EIA,
+2022-03-11,Henry Hub spot,Henry Hub,spot,4.7,$/MMBtu,available,EIA,
+2022-03-11,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-03-18,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.14,$/MMBtu,derived,EIA,
+2022-03-18,Henry Hub front-month,Henry Hub,front_month,4.765,$/MMBtu,available,EIA,
+2022-03-18,Henry Hub spot,Henry Hub,spot,4.68,$/MMBtu,available,EIA,
+2022-03-18,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-03-25,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.131,$/MMBtu,derived,EIA,
+2022-03-25,Henry Hub front-month,Henry Hub,front_month,5.258,$/MMBtu,available,EIA,
+2022-03-25,Henry Hub spot,Henry Hub,spot,5.14,$/MMBtu,available,EIA,
+2022-03-25,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-04-01,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.12,$/MMBtu,derived,EIA,
+2022-04-01,Henry Hub front-month,Henry Hub,front_month,5.562,$/MMBtu,available,EIA,
+2022-04-01,Henry Hub spot,Henry Hub,spot,5.41,$/MMBtu,available,EIA,
+2022-04-01,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-04-08,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.146,$/MMBtu,derived,EIA,
+2022-04-08,Henry Hub front-month,Henry Hub,front_month,6.082,$/MMBtu,available,EIA,
+2022-04-08,Henry Hub spot,Henry Hub,spot,6.08,$/MMBtu,available,EIA,
+2022-04-08,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-04-15,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.169,$/MMBtu,derived,EIA,
+2022-04-15,Henry Hub front-month,Henry Hub,front_month,6.905,$/MMBtu,available,EIA,
+2022-04-15,Henry Hub spot,Henry Hub,spot,6.64,$/MMBtu,available,EIA,
+2022-04-15,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-04-22,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.21,$/MMBtu,derived,EIA,
+2022-04-22,Henry Hub front-month,Henry Hub,front_month,7.085,$/MMBtu,available,EIA,
+2022-04-22,Henry Hub spot,Henry Hub,spot,7.1,$/MMBtu,available,EIA,
+2022-04-22,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-04-29,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.146,$/MMBtu,derived,EIA,
+2022-04-29,Henry Hub front-month,Henry Hub,front_month,6.984,$/MMBtu,available,EIA,
+2022-04-29,Henry Hub spot,Henry Hub,spot,6.81,$/MMBtu,available,EIA,
+2022-04-29,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-05-06,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.009,$/MMBtu,derived,EIA,
+2022-05-06,Henry Hub front-month,Henry Hub,front_month,8.134,$/MMBtu,available,EIA,
+2022-05-06,Henry Hub spot,Henry Hub,spot,8.04,$/MMBtu,available,EIA,
+2022-05-06,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-05-13,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.03,$/MMBtu,derived,EIA,
+2022-05-13,Henry Hub front-month,Henry Hub,front_month,7.491,$/MMBtu,available,EIA,
+2022-05-13,Henry Hub spot,Henry Hub,spot,7.47,$/MMBtu,available,EIA,
+2022-05-13,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-05-20,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.041,$/MMBtu,derived,EIA,
+2022-05-20,Henry Hub front-month,Henry Hub,front_month,8.204,$/MMBtu,available,EIA,
+2022-05-20,Henry Hub spot,Henry Hub,spot,8.21,$/MMBtu,available,EIA,
+2022-05-20,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-05-27,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.038,$/MMBtu,derived,EIA,
+2022-05-27,Henry Hub front-month,Henry Hub,front_month,8.829,$/MMBtu,available,EIA,
+2022-05-27,Henry Hub spot,Henry Hub,spot,8.79,$/MMBtu,available,EIA,
+2022-05-27,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-06-03,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.076,$/MMBtu,derived,EIA,
+2022-06-03,Henry Hub front-month,Henry Hub,front_month,8.462,$/MMBtu,available,EIA,
+2022-06-03,Henry Hub spot,Henry Hub,spot,8.54,$/MMBtu,available,EIA,
+2022-06-03,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-06-10,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.053,$/MMBtu,derived,EIA,
+2022-06-10,Henry Hub front-month,Henry Hub,front_month,9.025,$/MMBtu,available,EIA,
+2022-06-10,Henry Hub spot,Henry Hub,spot,8.95,$/MMBtu,available,EIA,
+2022-06-10,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-06-17,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.054,$/MMBtu,derived,EIA,
+2022-06-17,Henry Hub front-month,Henry Hub,front_month,7.525,$/MMBtu,available,EIA,
+2022-06-17,Henry Hub spot,Henry Hub,spot,7.93,$/MMBtu,available,EIA,
+2022-06-17,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-06-24,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.001,$/MMBtu,derived,EIA,
+2022-06-24,Henry Hub front-month,Henry Hub,front_month,6.531,$/MMBtu,available,EIA,
+2022-06-24,Henry Hub spot,Henry Hub,spot,6.43,$/MMBtu,available,EIA,
+2022-06-24,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-07-01,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.079,$/MMBtu,derived,EIA,
+2022-07-01,Henry Hub front-month,Henry Hub,front_month,6.141,$/MMBtu,available,EIA,
+2022-07-01,Henry Hub spot,Henry Hub,spot,6.35,$/MMBtu,available,EIA,
+2022-07-01,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-07-08,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.066,$/MMBtu,derived,EIA,
+2022-07-08,Henry Hub front-month,Henry Hub,front_month,5.841,$/MMBtu,available,EIA,
+2022-07-08,Henry Hub spot,Henry Hub,spot,5.9,$/MMBtu,available,EIA,
+2022-07-08,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-07-15,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.024,$/MMBtu,derived,EIA,
+2022-07-15,Henry Hub front-month,Henry Hub,front_month,6.579,$/MMBtu,available,EIA,
+2022-07-15,Henry Hub spot,Henry Hub,spot,6.76,$/MMBtu,available,EIA,
+2022-07-15,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-07-22,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.058,$/MMBtu,derived,EIA,
+2022-07-22,Henry Hub front-month,Henry Hub,front_month,7.796,$/MMBtu,available,EIA,
+2022-07-22,Henry Hub spot,Henry Hub,spot,7.76,$/MMBtu,available,EIA,
+2022-07-22,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-07-29,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.0,$/MMBtu,derived,EIA,
+2022-07-29,Henry Hub front-month,Henry Hub,front_month,8.554,$/MMBtu,available,EIA,
+2022-07-29,Henry Hub spot,Henry Hub,spot,8.74,$/MMBtu,available,EIA,
+2022-07-29,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-08-05,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.164,$/MMBtu,derived,EIA,
+2022-08-05,Henry Hub front-month,Henry Hub,front_month,8.088,$/MMBtu,available,EIA,
+2022-08-05,Henry Hub spot,Henry Hub,spot,8.14,$/MMBtu,available,EIA,
+2022-08-05,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-08-12,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.178,$/MMBtu,derived,EIA,
+2022-08-12,Henry Hub front-month,Henry Hub,front_month,8.253,$/MMBtu,available,EIA,
+2022-08-12,Henry Hub spot,Henry Hub,spot,8.15,$/MMBtu,available,EIA,
+2022-08-12,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-08-19,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.159,$/MMBtu,derived,EIA,
+2022-08-19,Henry Hub front-month,Henry Hub,front_month,9.165,$/MMBtu,available,EIA,
+2022-08-19,Henry Hub spot,Henry Hub,spot,9.19,$/MMBtu,available,EIA,
+2022-08-19,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-08-26,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.165,$/MMBtu,derived,EIA,
+2022-08-26,Henry Hub front-month,Henry Hub,front_month,9.375,$/MMBtu,available,EIA,
+2022-08-26,Henry Hub spot,Henry Hub,spot,9.56,$/MMBtu,available,EIA,
+2022-08-26,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-09-02,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.26,$/MMBtu,derived,EIA,
+2022-09-02,Henry Hub front-month,Henry Hub,front_month,9.114,$/MMBtu,available,EIA,
+2022-09-02,Henry Hub spot,Henry Hub,spot,9.17,$/MMBtu,available,EIA,
+2022-09-02,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-09-09,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.287,$/MMBtu,derived,EIA,
+2022-09-09,Henry Hub front-month,Henry Hub,front_month,7.975,$/MMBtu,available,EIA,
+2022-09-09,Henry Hub spot,Henry Hub,spot,8.3,$/MMBtu,available,EIA,
+2022-09-09,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-09-16,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.29,$/MMBtu,derived,EIA,
+2022-09-16,Henry Hub front-month,Henry Hub,front_month,8.347,$/MMBtu,available,EIA,
+2022-09-16,Henry Hub spot,Henry Hub,spot,8.42,$/MMBtu,available,EIA,
+2022-09-16,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-09-23,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.39,$/MMBtu,derived,EIA,
+2022-09-23,Henry Hub front-month,Henry Hub,front_month,7.433,$/MMBtu,available,EIA,
+2022-09-23,Henry Hub spot,Henry Hub,spot,7.69,$/MMBtu,available,EIA,
+2022-09-23,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-09-30,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.362,$/MMBtu,derived,EIA,
+2022-09-30,Henry Hub front-month,Henry Hub,front_month,6.812,$/MMBtu,available,EIA,
+2022-09-30,Henry Hub spot,Henry Hub,spot,6.63,$/MMBtu,available,EIA,
+2022-09-30,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-10-07,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.189,$/MMBtu,derived,EIA,
+2022-10-07,Henry Hub front-month,Henry Hub,front_month,6.791,$/MMBtu,available,EIA,
+2022-10-07,Henry Hub spot,Henry Hub,spot,6.01,$/MMBtu,available,EIA,
+2022-10-07,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-10-14,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.296,$/MMBtu,derived,EIA,
+2022-10-14,Henry Hub front-month,Henry Hub,front_month,6.532,$/MMBtu,available,EIA,
+2022-10-14,Henry Hub spot,Henry Hub,spot,6.29,$/MMBtu,available,EIA,
+2022-10-14,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-10-21,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.56,$/MMBtu,derived,EIA,
+2022-10-21,Henry Hub front-month,Henry Hub,front_month,5.505,$/MMBtu,available,EIA,
+2022-10-21,Henry Hub spot,Henry Hub,spot,5.48,$/MMBtu,available,EIA,
+2022-10-21,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-10-28,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.45,$/MMBtu,derived,EIA,
+2022-10-28,Henry Hub front-month,Henry Hub,front_month,5.458,$/MMBtu,available,EIA,
+2022-10-28,Henry Hub spot,Henry Hub,spot,5.12,$/MMBtu,available,EIA,
+2022-10-28,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-11-04,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.492,$/MMBtu,derived,EIA,
+2022-11-04,Henry Hub front-month,Henry Hub,front_month,6.142,$/MMBtu,available,EIA,
+2022-11-04,Henry Hub spot,Henry Hub,spot,4.57,$/MMBtu,available,EIA,
+2022-11-04,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-11-11,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.632,$/MMBtu,derived,EIA,
+2022-11-11,Henry Hub front-month,Henry Hub,front_month,6.213,$/MMBtu,available,EIA,
+2022-11-11,Henry Hub spot,Henry Hub,spot,4.34,$/MMBtu,available,EIA,
+2022-11-11,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-11-18,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.595,$/MMBtu,derived,EIA,
+2022-11-18,Henry Hub front-month,Henry Hub,front_month,6.168,$/MMBtu,available,EIA,
+2022-11-18,Henry Hub spot,Henry Hub,spot,6.06,$/MMBtu,available,EIA,
+2022-11-18,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-11-25,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.598,$/MMBtu,derived,EIA,
+2022-11-25,Henry Hub front-month,Henry Hub,front_month,6.972,$/MMBtu,available,EIA,
+2022-11-25,Henry Hub spot,Henry Hub,spot,6.41,$/MMBtu,available,EIA,
+2022-11-25,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-12-02,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-1.376,$/MMBtu,derived,EIA,
+2022-12-02,Henry Hub front-month,Henry Hub,front_month,6.779,$/MMBtu,available,EIA,
+2022-12-02,Henry Hub spot,Henry Hub,spot,6.06,$/MMBtu,available,EIA,
+2022-12-02,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-12-09,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-1.083,$/MMBtu,derived,EIA,
+2022-12-09,Henry Hub front-month,Henry Hub,front_month,5.795,$/MMBtu,available,EIA,
+2022-12-09,Henry Hub spot,Henry Hub,spot,4.6,$/MMBtu,available,EIA,
+2022-12-09,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-12-16,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-1.502,$/MMBtu,derived,EIA,
+2022-12-16,Henry Hub front-month,Henry Hub,front_month,6.704,$/MMBtu,available,EIA,
+2022-12-16,Henry Hub spot,Henry Hub,spot,6.78,$/MMBtu,available,EIA,
+2022-12-16,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-12-23,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.854,$/MMBtu,derived,EIA,
+2022-12-23,Henry Hub front-month,Henry Hub,front_month,5.317,$/MMBtu,available,EIA,
+2022-12-23,Henry Hub spot,Henry Hub,spot,6.35,$/MMBtu,available,EIA,
+2022-12-23,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2022-12-30,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.74,$/MMBtu,derived,EIA,
+2022-12-30,Henry Hub front-month,Henry Hub,front_month,4.756,$/MMBtu,available,EIA,
+2022-12-30,Henry Hub spot,Henry Hub,spot,4.06,$/MMBtu,available,EIA,
+2022-12-30,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-01-06,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.391,$/MMBtu,derived,EIA,
+2023-01-06,Henry Hub front-month,Henry Hub,front_month,3.898,$/MMBtu,available,EIA,
+2023-01-06,Henry Hub spot,Henry Hub,spot,3.65,$/MMBtu,available,EIA,
+2023-01-06,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-01-13,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.312,$/MMBtu,derived,EIA,
+2023-01-13,Henry Hub front-month,Henry Hub,front_month,3.667,$/MMBtu,available,EIA,
+2023-01-13,Henry Hub spot,Henry Hub,spot,3.46,$/MMBtu,available,EIA,
+2023-01-13,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-01-20,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.152,$/MMBtu,derived,EIA,
+2023-01-20,Henry Hub front-month,Henry Hub,front_month,3.337,$/MMBtu,available,EIA,
+2023-01-20,Henry Hub spot,Henry Hub,spot,3.17,$/MMBtu,available,EIA,
+2023-01-20,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-01-27,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.095,$/MMBtu,derived,EIA,
+2023-01-27,Henry Hub front-month,Henry Hub,front_month,3.165,$/MMBtu,available,EIA,
+2023-01-27,Henry Hub spot,Henry Hub,spot,3.08,$/MMBtu,available,EIA,
+2023-01-27,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-02-03,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.386,$/MMBtu,derived,EIA,
+2023-02-03,Henry Hub front-month,Henry Hub,front_month,2.539,$/MMBtu,available,EIA,
+2023-02-03,Henry Hub spot,Henry Hub,spot,2.64,$/MMBtu,available,EIA,
+2023-02-03,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-02-10,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.429,$/MMBtu,derived,EIA,
+2023-02-10,Henry Hub front-month,Henry Hub,front_month,2.476,$/MMBtu,available,EIA,
+2023-02-10,Henry Hub spot,Henry Hub,spot,2.34,$/MMBtu,available,EIA,
+2023-02-10,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-02-17,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.434,$/MMBtu,derived,EIA,
+2023-02-17,Henry Hub front-month,Henry Hub,front_month,2.421,$/MMBtu,available,EIA,
+2023-02-17,Henry Hub spot,Henry Hub,spot,2.41,$/MMBtu,available,EIA,
+2023-02-17,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-02-24,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.455,$/MMBtu,derived,EIA,
+2023-02-24,Henry Hub front-month,Henry Hub,front_month,2.253,$/MMBtu,available,EIA,
+2023-02-24,Henry Hub spot,Henry Hub,spot,2.18,$/MMBtu,available,EIA,
+2023-02-24,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-03-03,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.479,$/MMBtu,derived,EIA,
+2023-03-03,Henry Hub front-month,Henry Hub,front_month,2.813,$/MMBtu,available,EIA,
+2023-03-03,Henry Hub spot,Henry Hub,spot,2.6,$/MMBtu,available,EIA,
+2023-03-03,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-03-10,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.577,$/MMBtu,derived,EIA,
+2023-03-10,Henry Hub front-month,Henry Hub,front_month,2.557,$/MMBtu,available,EIA,
+2023-03-10,Henry Hub spot,Henry Hub,spot,2.48,$/MMBtu,available,EIA,
+2023-03-10,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-03-17,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.538,$/MMBtu,derived,EIA,
+2023-03-17,Henry Hub front-month,Henry Hub,front_month,2.494,$/MMBtu,available,EIA,
+2023-03-17,Henry Hub spot,Henry Hub,spot,2.47,$/MMBtu,available,EIA,
+2023-03-17,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-03-24,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.615,$/MMBtu,derived,EIA,
+2023-03-24,Henry Hub front-month,Henry Hub,front_month,2.222,$/MMBtu,available,EIA,
+2023-03-24,Henry Hub spot,Henry Hub,spot,2.06,$/MMBtu,available,EIA,
+2023-03-24,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-03-31,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.631,$/MMBtu,derived,EIA,
+2023-03-31,Henry Hub front-month,Henry Hub,front_month,2.086,$/MMBtu,available,EIA,
+2023-03-31,Henry Hub spot,Henry Hub,spot,2.01,$/MMBtu,available,EIA,
+2023-03-31,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-04-07,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.538,$/MMBtu,derived,EIA,
+2023-04-07,Henry Hub front-month,Henry Hub,front_month,2.092,$/MMBtu,available,EIA,
+2023-04-07,Henry Hub spot,Henry Hub,spot,2.14,$/MMBtu,available,EIA,
+2023-04-07,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-04-14,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.472,$/MMBtu,derived,EIA,
+2023-04-14,Henry Hub front-month,Henry Hub,front_month,2.114,$/MMBtu,available,EIA,
+2023-04-14,Henry Hub spot,Henry Hub,spot,2.09,$/MMBtu,available,EIA,
+2023-04-14,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-04-21,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.436,$/MMBtu,derived,EIA,
+2023-04-21,Henry Hub front-month,Henry Hub,front_month,2.269,$/MMBtu,available,EIA,
+2023-04-21,Henry Hub spot,Henry Hub,spot,2.21,$/MMBtu,available,EIA,
+2023-04-21,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-04-28,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.357,$/MMBtu,derived,EIA,
+2023-04-28,Henry Hub front-month,Henry Hub,front_month,2.292,$/MMBtu,available,EIA,
+2023-04-28,Henry Hub spot,Henry Hub,spot,2.2,$/MMBtu,available,EIA,
+2023-04-28,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-05-05,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.255,$/MMBtu,derived,EIA,
+2023-05-05,Henry Hub front-month,Henry Hub,front_month,2.188,$/MMBtu,available,EIA,
+2023-05-05,Henry Hub spot,Henry Hub,spot,2.03,$/MMBtu,available,EIA,
+2023-05-05,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-05-12,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.243,$/MMBtu,derived,EIA,
+2023-05-12,Henry Hub front-month,Henry Hub,front_month,2.23,$/MMBtu,available,EIA,
+2023-05-12,Henry Hub spot,Henry Hub,spot,2.1,$/MMBtu,available,EIA,
+2023-05-12,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-05-19,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.203,$/MMBtu,derived,EIA,
+2023-05-19,Henry Hub front-month,Henry Hub,front_month,2.459,$/MMBtu,available,EIA,
+2023-05-19,Henry Hub spot,Henry Hub,spot,2.29,$/MMBtu,available,EIA,
+2023-05-19,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-05-26,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.25,$/MMBtu,derived,EIA,
+2023-05-26,Henry Hub front-month,Henry Hub,front_month,2.321,$/MMBtu,available,EIA,
+2023-05-26,Henry Hub spot,Henry Hub,spot,2.17,$/MMBtu,available,EIA,
+2023-05-26,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-06-02,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.235,$/MMBtu,derived,EIA,
+2023-06-02,Henry Hub front-month,Henry Hub,front_month,2.231,$/MMBtu,available,EIA,
+2023-06-02,Henry Hub spot,Henry Hub,spot,1.93,$/MMBtu,available,EIA,
+2023-06-02,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-06-09,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.243,$/MMBtu,derived,EIA,
+2023-06-09,Henry Hub front-month,Henry Hub,front_month,2.288,$/MMBtu,available,EIA,
+2023-06-09,Henry Hub spot,Henry Hub,spot,1.99,$/MMBtu,available,EIA,
+2023-06-09,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-06-16,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.199,$/MMBtu,derived,EIA,
+2023-06-16,Henry Hub front-month,Henry Hub,front_month,2.423,$/MMBtu,available,EIA,
+2023-06-16,Henry Hub spot,Henry Hub,spot,2.05,$/MMBtu,available,EIA,
+2023-06-16,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-06-23,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.177,$/MMBtu,derived,EIA,
+2023-06-23,Henry Hub front-month,Henry Hub,front_month,2.607,$/MMBtu,available,EIA,
+2023-06-23,Henry Hub spot,Henry Hub,spot,2.28,$/MMBtu,available,EIA,
+2023-06-23,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-06-30,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.236,$/MMBtu,derived,EIA,
+2023-06-30,Henry Hub front-month,Henry Hub,front_month,2.731,$/MMBtu,available,EIA,
+2023-06-30,Henry Hub spot,Henry Hub,spot,2.58,$/MMBtu,available,EIA,
+2023-06-30,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-07-07,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.479,$/MMBtu,derived,EIA,
+2023-07-07,Henry Hub front-month,Henry Hub,front_month,2.639,$/MMBtu,available,EIA,
+2023-07-07,Henry Hub spot,Henry Hub,spot,2.53,$/MMBtu,available,EIA,
+2023-07-07,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-07-14,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.494,$/MMBtu,derived,EIA,
+2023-07-14,Henry Hub front-month,Henry Hub,front_month,2.623,$/MMBtu,available,EIA,
+2023-07-14,Henry Hub spot,Henry Hub,spot,2.53,$/MMBtu,available,EIA,
+2023-07-14,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-07-21,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.477,$/MMBtu,derived,EIA,
+2023-07-21,Henry Hub front-month,Henry Hub,front_month,2.643,$/MMBtu,available,EIA,
+2023-07-21,Henry Hub spot,Henry Hub,spot,2.54,$/MMBtu,available,EIA,
+2023-07-21,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-07-28,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.644,$/MMBtu,derived,EIA,
+2023-07-28,Henry Hub front-month,Henry Hub,front_month,2.642,$/MMBtu,available,EIA,
+2023-07-28,Henry Hub spot,Henry Hub,spot,2.59,$/MMBtu,available,EIA,
+2023-07-28,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-08-04,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.942,$/MMBtu,derived,EIA,
+2023-08-04,Henry Hub front-month,Henry Hub,front_month,2.563,$/MMBtu,available,EIA,
+2023-08-04,Henry Hub spot,Henry Hub,spot,2.49,$/MMBtu,available,EIA,
+2023-08-04,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-08-11,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.942,$/MMBtu,derived,EIA,
+2023-08-11,Henry Hub front-month,Henry Hub,front_month,2.799,$/MMBtu,available,EIA,
+2023-08-11,Henry Hub spot,Henry Hub,spot,2.76,$/MMBtu,available,EIA,
+2023-08-11,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-08-18,Henry Hub C4-C1 spread,Henry Hub,C4-C1,1.113,$/MMBtu,derived,EIA,
+2023-08-18,Henry Hub front-month,Henry Hub,front_month,2.644,$/MMBtu,available,EIA,
+2023-08-18,Henry Hub spot,Henry Hub,spot,2.59,$/MMBtu,available,EIA,
+2023-08-18,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-08-25,Henry Hub C4-C1 spread,Henry Hub,C4-C1,1.06,$/MMBtu,derived,EIA,
+2023-08-25,Henry Hub front-month,Henry Hub,front_month,2.55,$/MMBtu,available,EIA,
+2023-08-25,Henry Hub spot,Henry Hub,spot,2.53,$/MMBtu,available,EIA,
+2023-08-25,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-09-01,Henry Hub C4-C1 spread,Henry Hub,C4-C1,1.013,$/MMBtu,derived,EIA,
+2023-09-01,Henry Hub front-month,Henry Hub,front_month,2.693,$/MMBtu,available,EIA,
+2023-09-01,Henry Hub spot,Henry Hub,spot,2.57,$/MMBtu,available,EIA,
+2023-09-01,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-09-08,Henry Hub C4-C1 spread,Henry Hub,C4-C1,1.121,$/MMBtu,derived,EIA,
+2023-09-08,Henry Hub front-month,Henry Hub,front_month,2.569,$/MMBtu,available,EIA,
+2023-09-08,Henry Hub spot,Henry Hub,spot,2.52,$/MMBtu,available,EIA,
+2023-09-08,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-09-15,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.989,$/MMBtu,derived,EIA,
+2023-09-15,Henry Hub front-month,Henry Hub,front_month,2.677,$/MMBtu,available,EIA,
+2023-09-15,Henry Hub spot,Henry Hub,spot,2.71,$/MMBtu,available,EIA,
+2023-09-15,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-09-22,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.868,$/MMBtu,derived,EIA,
+2023-09-22,Henry Hub front-month,Henry Hub,front_month,2.711,$/MMBtu,available,EIA,
+2023-09-22,Henry Hub spot,Henry Hub,spot,2.62,$/MMBtu,available,EIA,
+2023-09-22,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-09-29,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.753,$/MMBtu,derived,EIA,
+2023-09-29,Henry Hub front-month,Henry Hub,front_month,2.787,$/MMBtu,available,EIA,
+2023-09-29,Henry Hub spot,Henry Hub,spot,2.66,$/MMBtu,available,EIA,
+2023-09-29,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-10-06,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.527,$/MMBtu,derived,EIA,
+2023-10-06,Henry Hub front-month,Henry Hub,front_month,3.051,$/MMBtu,available,EIA,
+2023-10-06,Henry Hub spot,Henry Hub,spot,2.91,$/MMBtu,available,EIA,
+2023-10-06,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-10-13,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.458,$/MMBtu,derived,EIA,
+2023-10-13,Henry Hub front-month,Henry Hub,front_month,3.343,$/MMBtu,available,EIA,
+2023-10-13,Henry Hub spot,Henry Hub,spot,3.2,$/MMBtu,available,EIA,
+2023-10-13,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-10-20,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.566,$/MMBtu,derived,EIA,
+2023-10-20,Henry Hub front-month,Henry Hub,front_month,3.02,$/MMBtu,available,EIA,
+2023-10-20,Henry Hub spot,Henry Hub,spot,2.86,$/MMBtu,available,EIA,
+2023-10-20,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-10-27,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.501,$/MMBtu,derived,EIA,
+2023-10-27,Henry Hub front-month,Henry Hub,front_month,3.057,$/MMBtu,available,EIA,
+2023-10-27,Henry Hub spot,Henry Hub,spot,2.89,$/MMBtu,available,EIA,
+2023-10-27,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-11-03,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.071,$/MMBtu,derived,EIA,
+2023-11-03,Henry Hub front-month,Henry Hub,front_month,3.482,$/MMBtu,available,EIA,
+2023-11-03,Henry Hub spot,Henry Hub,spot,3.17,$/MMBtu,available,EIA,
+2023-11-03,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-11-10,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.032,$/MMBtu,derived,EIA,
+2023-11-10,Henry Hub front-month,Henry Hub,front_month,3.117,$/MMBtu,available,EIA,
+2023-11-10,Henry Hub spot,Henry Hub,spot,2.46,$/MMBtu,available,EIA,
+2023-11-10,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-11-17,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.044,$/MMBtu,derived,EIA,
+2023-11-17,Henry Hub front-month,Henry Hub,front_month,3.103,$/MMBtu,available,EIA,
+2023-11-17,Henry Hub spot,Henry Hub,spot,2.74,$/MMBtu,available,EIA,
+2023-11-17,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-11-24,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.048,$/MMBtu,derived,EIA,
+2023-11-24,Henry Hub front-month,Henry Hub,front_month,2.87,$/MMBtu,available,EIA,
+2023-11-24,Henry Hub spot,Henry Hub,spot,2.64,$/MMBtu,available,EIA,
+2023-11-24,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-12-01,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.14,$/MMBtu,derived,EIA,
+2023-12-01,Henry Hub front-month,Henry Hub,front_month,2.784,$/MMBtu,available,EIA,
+2023-12-01,Henry Hub spot,Henry Hub,spot,2.72,$/MMBtu,available,EIA,
+2023-12-01,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-12-08,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.202,$/MMBtu,derived,EIA,
+2023-12-08,Henry Hub front-month,Henry Hub,front_month,2.628,$/MMBtu,available,EIA,
+2023-12-08,Henry Hub spot,Henry Hub,spot,2.62,$/MMBtu,available,EIA,
+2023-12-08,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-12-15,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.154,$/MMBtu,derived,EIA,
+2023-12-15,Henry Hub front-month,Henry Hub,front_month,2.392,$/MMBtu,available,EIA,
+2023-12-15,Henry Hub spot,Henry Hub,spot,2.38,$/MMBtu,available,EIA,
+2023-12-15,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-12-22,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.261,$/MMBtu,derived,EIA,
+2023-12-22,Henry Hub front-month,Henry Hub,front_month,2.525,$/MMBtu,available,EIA,
+2023-12-22,Henry Hub spot,Henry Hub,spot,2.5,$/MMBtu,available,EIA,
+2023-12-22,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2023-12-29,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.24,$/MMBtu,derived,EIA,
+2023-12-29,Henry Hub front-month,Henry Hub,front_month,2.56,$/MMBtu,available,EIA,
+2023-12-29,Henry Hub spot,Henry Hub,spot,2.56,$/MMBtu,available,EIA,
+2023-12-29,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-01-05,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.217,$/MMBtu,derived,EIA,
+2024-01-05,Henry Hub front-month,Henry Hub,front_month,2.738,$/MMBtu,available,EIA,
+2024-01-05,Henry Hub spot,Henry Hub,spot,2.68,$/MMBtu,available,EIA,
+2024-01-05,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-01-12,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.5,$/MMBtu,derived,EIA,
+2024-01-12,Henry Hub front-month,Henry Hub,front_month,3.124,$/MMBtu,available,EIA,
+2024-01-12,Henry Hub spot,Henry Hub,spot,5.11,$/MMBtu,available,EIA,
+2024-01-12,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-01-19,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.277,$/MMBtu,derived,EIA,
+2024-01-19,Henry Hub front-month,Henry Hub,front_month,2.747,$/MMBtu,available,EIA,
+2024-01-19,Henry Hub spot,Henry Hub,spot,2.92,$/MMBtu,available,EIA,
+2024-01-19,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-01-26,Henry Hub C4-C1 spread,Henry Hub,C4-C1,-0.261,$/MMBtu,derived,EIA,
+2024-01-26,Henry Hub front-month,Henry Hub,front_month,2.559,$/MMBtu,available,EIA,
+2024-01-26,Henry Hub spot,Henry Hub,spot,2.38,$/MMBtu,available,EIA,
+2024-01-26,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-02-02,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.157,$/MMBtu,derived,EIA,
+2024-02-02,Henry Hub front-month,Henry Hub,front_month,2.159,$/MMBtu,available,EIA,
+2024-02-02,Henry Hub spot,Henry Hub,spot,2.21,$/MMBtu,available,EIA,
+2024-02-02,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-02-09,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.269,$/MMBtu,derived,EIA,
+2024-02-09,Henry Hub front-month,Henry Hub,front_month,1.964,$/MMBtu,available,EIA,
+2024-02-09,Henry Hub spot,Henry Hub,spot,1.93,$/MMBtu,available,EIA,
+2024-02-09,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-02-16,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.361,$/MMBtu,derived,EIA,
+2024-02-16,Henry Hub front-month,Henry Hub,front_month,1.651,$/MMBtu,available,EIA,
+2024-02-16,Henry Hub spot,Henry Hub,spot,1.59,$/MMBtu,available,EIA,
+2024-02-16,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-02-23,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.434,$/MMBtu,derived,EIA,
+2024-02-23,Henry Hub front-month,Henry Hub,front_month,1.671,$/MMBtu,available,EIA,
+2024-02-23,Henry Hub spot,Henry Hub,spot,1.56,$/MMBtu,available,EIA,
+2024-02-23,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-03-01,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.597,$/MMBtu,derived,EIA,
+2024-03-01,Henry Hub front-month,Henry Hub,front_month,1.771,$/MMBtu,available,EIA,
+2024-03-01,Henry Hub spot,Henry Hub,spot,1.58,$/MMBtu,available,EIA,
+2024-03-01,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-03-08,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.633,$/MMBtu,derived,EIA,
+2024-03-08,Henry Hub front-month,Henry Hub,front_month,1.885,$/MMBtu,available,EIA,
+2024-03-08,Henry Hub spot,Henry Hub,spot,1.55,$/MMBtu,available,EIA,
+2024-03-08,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-03-15,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.698,$/MMBtu,derived,EIA,
+2024-03-15,Henry Hub front-month,Henry Hub,front_month,1.705,$/MMBtu,available,EIA,
+2024-03-15,Henry Hub spot,Henry Hub,spot,1.4,$/MMBtu,available,EIA,
+2024-03-15,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-03-22,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.687,$/MMBtu,derived,EIA,
+2024-03-22,Henry Hub front-month,Henry Hub,front_month,1.698,$/MMBtu,available,EIA,
+2024-03-22,Henry Hub spot,Henry Hub,spot,1.54,$/MMBtu,available,EIA,
+2024-03-22,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-03-29,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.71,$/MMBtu,derived,EIA,
+2024-03-29,Henry Hub front-month,Henry Hub,front_month,1.668,$/MMBtu,available,EIA,
+2024-03-29,Henry Hub spot,Henry Hub,spot,1.48,$/MMBtu,available,EIA,
+2024-03-29,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-04-05,Henry Hub C4-C1 spread,Henry Hub,C4-C1,0.662,$/MMBtu,derived,EIA,
+2024-04-05,Henry Hub front-month,Henry Hub,front_month,1.82,$/MMBtu,available,EIA,
+2024-04-05,Henry Hub spot,Henry Hub,spot,1.7,$/MMBtu,available,EIA,
+2024-04-05,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-04-12,Henry Hub spot,Henry Hub,spot,1.69,$/MMBtu,available,EIA,
+2024-04-12,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-04-19,Henry Hub spot,Henry Hub,spot,1.46,$/MMBtu,available,EIA,
+2024-04-19,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-04-26,Henry Hub spot,Henry Hub,spot,1.54,$/MMBtu,available,EIA,
+2024-04-26,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-05-03,Henry Hub spot,Henry Hub,spot,1.64,$/MMBtu,available,EIA,
+2024-05-03,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-05-10,Henry Hub spot,Henry Hub,spot,2.0,$/MMBtu,available,EIA,
+2024-05-10,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-05-17,Henry Hub spot,Henry Hub,spot,2.23,$/MMBtu,available,EIA,
+2024-05-17,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-05-24,Henry Hub spot,Henry Hub,spot,2.48,$/MMBtu,available,EIA,
+2024-05-24,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-05-31,Henry Hub spot,Henry Hub,spot,2.03,$/MMBtu,available,EIA,
+2024-05-31,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-06-07,Henry Hub spot,Henry Hub,spot,2.43,$/MMBtu,available,EIA,
+2024-06-07,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-06-14,Henry Hub spot,Henry Hub,spot,2.73,$/MMBtu,available,EIA,
+2024-06-14,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-06-21,Henry Hub spot,Henry Hub,spot,2.44,$/MMBtu,available,EIA,
+2024-06-21,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-06-28,Henry Hub spot,Henry Hub,spot,2.52,$/MMBtu,available,EIA,
+2024-06-28,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-07-05,Henry Hub spot,Henry Hub,spot,2.08,$/MMBtu,available,EIA,
+2024-07-05,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-07-12,Henry Hub spot,Henry Hub,spot,2.26,$/MMBtu,available,EIA,
+2024-07-12,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-07-19,Henry Hub spot,Henry Hub,spot,2.02,$/MMBtu,available,EIA,
+2024-07-19,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-07-26,Henry Hub spot,Henry Hub,spot,2.06,$/MMBtu,available,EIA,
+2024-07-26,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-08-02,Henry Hub spot,Henry Hub,spot,1.9,$/MMBtu,available,EIA,
+2024-08-02,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-08-09,Henry Hub spot,Henry Hub,spot,1.88,$/MMBtu,available,EIA,
+2024-08-09,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-08-16,Henry Hub spot,Henry Hub,spot,2.13,$/MMBtu,available,EIA,
+2024-08-16,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-08-23,Henry Hub spot,Henry Hub,spot,2.04,$/MMBtu,available,EIA,
+2024-08-23,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-08-30,Henry Hub spot,Henry Hub,spot,1.94,$/MMBtu,available,EIA,
+2024-08-30,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-09-06,Henry Hub spot,Henry Hub,spot,2.02,$/MMBtu,available,EIA,
+2024-09-06,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-09-13,Henry Hub spot,Henry Hub,spot,2.13,$/MMBtu,available,EIA,
+2024-09-13,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-09-20,Henry Hub spot,Henry Hub,spot,2.26,$/MMBtu,available,EIA,
+2024-09-20,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-09-27,Henry Hub spot,Henry Hub,spot,2.56,$/MMBtu,available,EIA,
+2024-09-27,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-10-04,Henry Hub spot,Henry Hub,spot,2.66,$/MMBtu,available,EIA,
+2024-10-04,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-10-11,Henry Hub spot,Henry Hub,spot,2.4,$/MMBtu,available,EIA,
+2024-10-11,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-10-18,Henry Hub spot,Henry Hub,spot,2.15,$/MMBtu,available,EIA,
+2024-10-18,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-10-25,Henry Hub spot,Henry Hub,spot,1.88,$/MMBtu,available,EIA,
+2024-10-25,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-11-01,Henry Hub spot,Henry Hub,spot,1.83,$/MMBtu,available,EIA,
+2024-11-01,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-11-08,Henry Hub spot,Henry Hub,spot,1.5,$/MMBtu,available,EIA,
+2024-11-08,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-11-15,Henry Hub spot,Henry Hub,spot,1.79,$/MMBtu,available,EIA,
+2024-11-15,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-11-22,Henry Hub spot,Henry Hub,spot,2.35,$/MMBtu,available,EIA,
+2024-11-22,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-11-29,Henry Hub spot,Henry Hub,spot,3.19,$/MMBtu,available,EIA,
+2024-11-29,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-12-06,Henry Hub spot,Henry Hub,spot,2.9,$/MMBtu,available,EIA,
+2024-12-06,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-12-13,Henry Hub spot,Henry Hub,spot,3.03,$/MMBtu,available,EIA,
+2024-12-13,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-12-20,Henry Hub spot,Henry Hub,spot,3.0,$/MMBtu,available,EIA,
+2024-12-20,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2024-12-27,Henry Hub spot,Henry Hub,spot,2.94,$/MMBtu,available,EIA,
+2024-12-27,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-01-03,Henry Hub spot,Henry Hub,spot,3.46,$/MMBtu,available,EIA,
+2025-01-03,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-01-10,Henry Hub spot,Henry Hub,spot,3.93,$/MMBtu,available,EIA,
+2025-01-10,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-01-17,Henry Hub spot,Henry Hub,spot,5.47,$/MMBtu,available,EIA,
+2025-01-17,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-01-24,Henry Hub spot,Henry Hub,spot,4.02,$/MMBtu,available,EIA,
+2025-01-24,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-01-31,Henry Hub spot,Henry Hub,spot,3.31,$/MMBtu,available,EIA,
+2025-01-31,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-02-07,Henry Hub spot,Henry Hub,spot,3.28,$/MMBtu,available,EIA,
+2025-02-07,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-02-14,Henry Hub spot,Henry Hub,spot,4.03,$/MMBtu,available,EIA,
+2025-02-14,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-02-21,Henry Hub spot,Henry Hub,spot,5.9,$/MMBtu,available,EIA,
+2025-02-21,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-02-28,Henry Hub spot,Henry Hub,spot,3.89,$/MMBtu,available,EIA,
+2025-02-28,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-03-07,Henry Hub spot,Henry Hub,spot,4.27,$/MMBtu,available,EIA,
+2025-03-07,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-03-14,Henry Hub spot,Henry Hub,spot,4.15,$/MMBtu,available,EIA,
+2025-03-14,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-03-21,Henry Hub spot,Henry Hub,spot,4.14,$/MMBtu,available,EIA,
+2025-03-21,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-03-28,Henry Hub spot,Henry Hub,spot,3.92,$/MMBtu,available,EIA,
+2025-03-28,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-04-04,Henry Hub spot,Henry Hub,spot,4.07,$/MMBtu,available,EIA,
+2025-04-04,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-04-11,Henry Hub spot,Henry Hub,spot,3.67,$/MMBtu,available,EIA,
+2025-04-11,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-04-18,Henry Hub spot,Henry Hub,spot,3.26,$/MMBtu,available,EIA,
+2025-04-18,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-04-25,Henry Hub spot,Henry Hub,spot,3.0,$/MMBtu,available,EIA,
+2025-04-25,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-05-02,Henry Hub spot,Henry Hub,spot,3.09,$/MMBtu,available,EIA,
+2025-05-02,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-05-09,Henry Hub spot,Henry Hub,spot,3.19,$/MMBtu,available,EIA,
+2025-05-09,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-05-16,Henry Hub spot,Henry Hub,spot,3.2,$/MMBtu,available,EIA,
+2025-05-16,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-05-23,Henry Hub spot,Henry Hub,spot,3.05,$/MMBtu,available,EIA,
+2025-05-23,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-05-30,Henry Hub spot,Henry Hub,spot,3.03,$/MMBtu,available,EIA,
+2025-05-30,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-06-06,Henry Hub spot,Henry Hub,spot,2.84,$/MMBtu,available,EIA,
+2025-06-06,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-06-13,Henry Hub spot,Henry Hub,spot,2.84,$/MMBtu,available,EIA,
+2025-06-13,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-06-20,Henry Hub spot,Henry Hub,spot,3.08,$/MMBtu,available,EIA,
+2025-06-20,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-06-27,Henry Hub spot,Henry Hub,spot,3.3,$/MMBtu,available,EIA,
+2025-06-27,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-07-04,Henry Hub spot,Henry Hub,spot,3.19,$/MMBtu,available,EIA,
+2025-07-04,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-07-11,Henry Hub spot,Henry Hub,spot,3.17,$/MMBtu,available,EIA,
+2025-07-11,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-07-18,Henry Hub spot,Henry Hub,spot,3.39,$/MMBtu,available,EIA,
+2025-07-18,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-07-25,Henry Hub spot,Henry Hub,spot,3.19,$/MMBtu,available,EIA,
+2025-07-25,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-08-01,Henry Hub spot,Henry Hub,spot,3.03,$/MMBtu,available,EIA,
+2025-08-01,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-08-08,Henry Hub spot,Henry Hub,spot,2.99,$/MMBtu,available,EIA,
+2025-08-08,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-08-15,Henry Hub spot,Henry Hub,spot,2.94,$/MMBtu,available,EIA,
+2025-08-15,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-08-22,Henry Hub spot,Henry Hub,spot,2.85,$/MMBtu,available,EIA,
+2025-08-22,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-08-29,Henry Hub spot,Henry Hub,spot,2.85,$/MMBtu,available,EIA,
+2025-08-29,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-09-05,Henry Hub spot,Henry Hub,spot,2.97,$/MMBtu,available,EIA,
+2025-09-05,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-09-12,Henry Hub spot,Henry Hub,spot,2.96,$/MMBtu,available,EIA,
+2025-09-12,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-09-19,Henry Hub spot,Henry Hub,spot,3.05,$/MMBtu,available,EIA,
+2025-09-19,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-09-26,Henry Hub spot,Henry Hub,spot,2.91,$/MMBtu,available,EIA,
+2025-09-26,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-10-03,Henry Hub spot,Henry Hub,spot,3.16,$/MMBtu,available,EIA,
+2025-10-03,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-10-10,Henry Hub spot,Henry Hub,spot,3.23,$/MMBtu,available,EIA,
+2025-10-10,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-10-17,Henry Hub spot,Henry Hub,spot,2.8,$/MMBtu,available,EIA,
+2025-10-17,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-10-24,Henry Hub spot,Henry Hub,spot,3.25,$/MMBtu,available,EIA,
+2025-10-24,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-10-31,Henry Hub spot,Henry Hub,spot,3.42,$/MMBtu,available,EIA,
+2025-10-31,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-11-07,Henry Hub spot,Henry Hub,spot,3.54,$/MMBtu,available,EIA,
+2025-11-07,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-11-14,Henry Hub spot,Henry Hub,spot,3.62,$/MMBtu,available,EIA,
+2025-11-14,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-11-21,Henry Hub spot,Henry Hub,spot,3.89,$/MMBtu,available,EIA,
+2025-11-21,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-11-28,Henry Hub spot,Henry Hub,spot,4.29,$/MMBtu,available,EIA,
+2025-11-28,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-12-05,Henry Hub spot,Henry Hub,spot,4.97,$/MMBtu,available,EIA,
+2025-12-05,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-12-12,Henry Hub spot,Henry Hub,spot,4.6,$/MMBtu,available,EIA,
+2025-12-12,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-12-19,Henry Hub spot,Henry Hub,spot,3.71,$/MMBtu,available,EIA,
+2025-12-19,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2025-12-26,Henry Hub spot,Henry Hub,spot,3.45,$/MMBtu,available,EIA,
+2025-12-26,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2026-01-02,Henry Hub spot,Henry Hub,spot,4.25,$/MMBtu,available,EIA,
+2026-01-02,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2026-01-09,Henry Hub spot,Henry Hub,spot,2.91,$/MMBtu,available,EIA,
+2026-01-09,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2026-01-16,Henry Hub spot,Henry Hub,spot,3.0,$/MMBtu,available,EIA,
+2026-01-16,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2026-01-23,Henry Hub spot,Henry Hub,spot,12.02,$/MMBtu,available,EIA,
+2026-01-23,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2026-01-30,Henry Hub spot,Henry Hub,spot,13.8,$/MMBtu,available,EIA,
+2026-01-30,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2026-02-06,Henry Hub spot,Henry Hub,spot,5.01,$/MMBtu,available,EIA,
+2026-02-06,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2026-02-13,Henry Hub spot,Henry Hub,spot,3.27,$/MMBtu,available,EIA,
+2026-02-13,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2026-02-20,Henry Hub spot,Henry Hub,spot,3.08,$/MMBtu,available,EIA,
+2026-02-20,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2026-02-27,Henry Hub spot,Henry Hub,spot,3.01,$/MMBtu,available,EIA,
+2026-02-27,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2026-03-06,Henry Hub spot,Henry Hub,spot,2.99,$/MMBtu,available,EIA,
+2026-03-06,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2026-03-13,Henry Hub spot,Henry Hub,spot,3.19,$/MMBtu,available,EIA,
+2026-03-13,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2026-03-20,Henry Hub spot,Henry Hub,spot,3.11,$/MMBtu,available,EIA,
+2026-03-20,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2026-03-27,Henry Hub spot,Henry Hub,spot,2.95,$/MMBtu,available,EIA,
+2026-03-27,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2026-04-03,Henry Hub spot,Henry Hub,spot,2.9,$/MMBtu,available,EIA,
+2026-04-03,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2026-04-10,Henry Hub spot,Henry Hub,spot,2.85,$/MMBtu,available,EIA,
+2026-04-10,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2026-04-17,Henry Hub spot,Henry Hub,spot,2.77,$/MMBtu,available,EIA,
+2026-04-17,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2026-04-24,Henry Hub spot,Henry Hub,spot,2.7,$/MMBtu,available,EIA,
+2026-04-24,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2026-05-01,Henry Hub spot,Henry Hub,spot,2.66,$/MMBtu,available,EIA,
+2026-05-01,TTF/JKM licensed marks unavailable,TTF/JKM,,,,missing optional marks,Local price marks,"Add raw/global_gas_prices.csv or raw/gas_price_marks.csv to calculate TTF, JKM, and LNG arb spreads."
+2026-06-04,JKM front-month,JKM,front_month,18.815129,$/MMBtu,available,Local price marks,
+2026-06-04,JKM vs TTF front-month,JKM-TTF,front_month,2.094881,$/MMBtu,derived,Local price marks,
+2026-06-04,TTF front-month,TTF,front_month,16.720248,$/MMBtu,available,Local price marks,
+2026-06-04,TTF winter,TTF,winter,14.906697,$/MMBtu,available,Local price marks,
+2026-06-04,TTF winter-front spread,TTF,winter-front,-1.813551,$/MMBtu,derived,Local price marks,
+2026-06-04,TTF-HH front-month spread,TTF-HH,front_month,14.060248,$/MMBtu,derived,EIA + local price marks,TTF date uses latest available Henry Hub spot from 2026-05-01.

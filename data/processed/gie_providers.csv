@@ -1,0 +1,198 @@
+country,provider_type,eic_code,url,short_name,name,company_eic,facility_eic
+AT,SSO,25X-GSALLC-----E,https://agsi.gie.eu/api?country=AT&company=25X-GSALLC-----E,GSA,GSA LLC,25X-GSALLC-----E,
+AT,DSR,25W-SPHAID-GAZ-M,https://agsi.gie.eu/api?country=AT&company=25X-GSALLC-----E&facility=25W-SPHAID-GAZ-M,,UGS Haidach (GSA) // historical data prior to 6 Oct 2022,25X-GSALLC-----E,25W-SPHAID-GAZ-M
+AT,SSO,25X-OMVGASSTORA5,https://agsi.gie.eu/api?country=AT&company=25X-OMVGASSTORA5,OMV Gas Storage,OMV Gas Storage GmbH,25X-OMVGASSTORA5,
+AT,DSR,21W000000000081Y,https://agsi.gie.eu/api?country=AT&company=25X-OMVGASSTORA5&facility=21W000000000081Y,,VGS OMV Gas Storage Pool (Tallesbrunn & Schönkirchen / Reyersdorf),25X-OMVGASSTORA5,21W000000000081Y
+AT,SSO,23X----100225-1C,https://agsi.gie.eu/api?country=AT&company=23X----100225-1C,RAG Energy Storage,RAG Energy Storage,23X----100225-1C,
+AT,DSR,21W000000000079L,https://agsi.gie.eu/api?country=AT&company=23X----100225-1C&facility=21W000000000079L,,"RAG Storage Pool (Puchkirchen / Haag, Aigelsbrunn, Haidach 5, 7Fields-RAG, Haidach)",23X----100225-1C,21W000000000079L
+AT,SSO,37X0000000002964,https://agsi.gie.eu/api?country=AT&company=37X0000000002964,SEFE Storage,SEFE Storage GmbH,37X0000000002964,
+AT,DSR,21W000000000078N,https://agsi.gie.eu/api?country=AT&company=37X0000000002964&facility=21W000000000078N,,UGS Haidach (SEFE Storage),37X0000000002964,21W000000000078N
+AT,SSO,21X000000001127H,https://agsi.gie.eu/api?country=AT&company=21X000000001127H,Uniper Energy Storage (AT),Uniper Energy Storage GmbH,21X000000001127H,
+AT,DSR,21W000000000057V,https://agsi.gie.eu/api?country=AT&company=21X000000001127H&facility=21W000000000057V,,UGS 7 Fields (Uniper Energy Storage) - AT,21X000000001127H,21W000000000057V
+BE,SSO,21X-BE-A-A0A0A-Y,https://agsi.gie.eu/api?country=BE&company=21X-BE-A-A0A0A-Y,Fluxys,Fluxys Belgium S.A.,21X-BE-A-A0A0A-Y,
+BE,ASR,21Z000000000102A,https://agsi.gie.eu/api?country=BE&company=21X-BE-A-A0A0A-Y&facility=21Z000000000102A,,UGS Loenhout,21X-BE-A-A0A0A-Y,21Z000000000102A
+BG,SSO,21X-BG-A-A0A0A-C,https://agsi.gie.eu/api?country=BG&company=21X-BG-A-A0A0A-C,Bulgartransgaz (4),Bulgartransgaz EAD,21X-BG-A-A0A0A-C,
+BG,DSR,21W000000000031C,https://agsi.gie.eu/api?country=BG&company=21X-BG-A-A0A0A-C&facility=21W000000000031C,,UGS Chiren,21X-BG-A-A0A0A-C,21W000000000031C
+HR,SSO,31X-PSP-OSS-HR-D,https://agsi.gie.eu/api?country=HR&company=31X-PSP-OSS-HR-D,PSP,Podzemno skladište plina d.o.o.,31X-PSP-OSS-HR-D,
+HR,DSR,21W000000000077P,https://agsi.gie.eu/api?country=HR&company=31X-PSP-OSS-HR-D&facility=21W000000000077P,,UGS Okoli,31X-PSP-OSS-HR-D,21W000000000077P
+CZ,SSO,27XG-RWE-GAS-STI,https://agsi.gie.eu/api?country=CZ&company=27XG-RWE-GAS-STI,Gas Storage CZ,"Gas Storage CZ, a.s.",27XG-RWE-GAS-STI,
+CZ,DSR,21W000000000076R,https://agsi.gie.eu/api?country=CZ&company=27XG-RWE-GAS-STI&facility=21W000000000076R,,"VGS GSCZ (Háje, Třanovice, Štramberk, Tvrdonice, Dolni Dunajovice, Lobodice)",27XG-RWE-GAS-STI,21W000000000076R
+CZ,SSO,27XG-MNDGS-CZ--R,https://agsi.gie.eu/api?country=CZ&company=27XG-MNDGS-CZ--R,MND Energy Storage,MND Energy Storage a.s.,27XG-MNDGS-CZ--R,
+CZ,DSR,21W000000000075T,https://agsi.gie.eu/api?country=CZ&company=27XG-MNDGS-CZ--R&facility=21W000000000075T,,UGS Uhřice,27XG-MNDGS-CZ--R,21W000000000075T
+CZ,SSO,27X-MORAVIAGS--E,https://agsi.gie.eu/api?country=CZ&company=27X-MORAVIAGS--E,MND Gas Storage,MND Gas Storage a.s.,27X-MORAVIAGS--E,
+CZ,DSR,21W000000000102F,https://agsi.gie.eu/api?country=CZ&company=27X-MORAVIAGS--E&facility=21W000000000102F,,UGS Dambořice,27X-MORAVIAGS--E,21W000000000102F
+CZ,SSO,27X-SPPSTORAGE-R,https://agsi.gie.eu/api?country=CZ&company=27X-SPPSTORAGE-R,SPP Storage,SPP Storage,27X-SPPSTORAGE-R,
+CZ,DSR,21W000000000074V,https://agsi.gie.eu/api?country=CZ&company=27X-SPPSTORAGE-R&facility=21W000000000074V,,UGS Dolni Bojanovice,27X-SPPSTORAGE-R,21W000000000074V
+DK,SSO,21X000000001104T,https://agsi.gie.eu/api?country=DK&company=21X000000001104T,GSD,Gas Storage Denmark,21X000000001104T,
+DK,ASF,45W000000000112V,https://agsi.gie.eu/api?country=DK&company=21X000000001104T&facility=45W000000000112V,,"VGS GSD Gas Storage (Lille Torup, Stenlille)",21X000000001104T,45W000000000112V
+FR,SSO,21X000000001083B,https://agsi.gie.eu/api?country=FR&company=21X000000001083B,Storengy,Storengy S.A.,21X000000001083B,
+FR,ASF,21W000000000073X,https://agsi.gie.eu/api?country=FR&company=21X000000001083B&facility=21W000000000073X,,"VGS SERENE NORD (Trois Fontaines l’Abbaye, Cerville, Germiny-sous-Coulombs, Saint-Clair-sur-Epte)",21X000000001083B,21W000000000073X
+FR,ASR,21W000000000072Z,https://agsi.gie.eu/api?country=FR&company=21X000000001083B&facility=21W000000000072Z,,"VGS SEDIANE LITTORAL  // Historical data prior to 1 April 2019 (Chémery, Céré-la-Ronde, Soings-en-Sologne)",21X000000001083B,21W000000000072Z
+FR,ASF,21W0000000000710,https://agsi.gie.eu/api?country=FR&company=21X000000001083B&facility=21W0000000000710,,"VGS SEDIANE (Saint-Illiers, Beynes Supérieur, Beynes Profond)",21X000000001083B,21W0000000000710
+FR,ASF,21W0000000000702,https://agsi.gie.eu/api?country=FR&company=21X000000001083B&facility=21W0000000000702,,VGS SEDIANE B (Gournay-sur-Aronde),21X000000001083B,21W0000000000702
+FR,ASR,21W000000000069O,https://agsi.gie.eu/api?country=FR&company=21X000000001083B&facility=21W000000000069O,,"VGS SERENE SUD // Historical data prior to 1 April 2019 (Chémery, Céré-la-Ronde, Soings-en-Sologne)",21X000000001083B,21W000000000069O
+FR,ASR,21W000000000084S,https://agsi.gie.eu/api?country=FR&company=21X000000001083B&facility=21W000000000084S,,"VGS SALINE (Tersanne, Etrez, Manosque)",21X000000001083B,21W000000000084S
+FR,ASF,63W197197128864M,https://agsi.gie.eu/api?country=FR&company=21X000000001083B&facility=63W197197128864M,,"VGS SERENE ATLANTIQUE ((Chéméry, Céré-la-Ronde, Soings-en-Sologne)",21X000000001083B,63W197197128864M
+FR,SSO,21X-FR-B-A0A0A-J,https://agsi.gie.eu/api?country=FR&company=21X-FR-B-A0A0A-J,Teréga,Teréga S.A.,21X-FR-B-A0A0A-J,
+FR,ASR,21W000000000068Q,https://agsi.gie.eu/api?country=FR&company=21X-FR-B-A0A0A-J&facility=21W000000000068Q,,VGS Lussagnet (TERÉGA),21X-FR-B-A0A0A-J,21W000000000068Q
+DE,SSO,37X0000000000151,https://agsi.gie.eu/api?country=DE&company=37X0000000000151,bayernugs,bayernugs GmbH,37X0000000000151,
+DE,DSR,21W0000000000184,https://agsi.gie.eu/api?country=DE&company=37X0000000000151&facility=21W0000000000184,,UGS Wolfersberg,37X0000000000151,21W0000000000184
+DE,SSO,37X0000000000224,https://agsi.gie.eu/api?country=DE&company=37X0000000000224,BES,Berliner Erdgasspeicher GmbH & Co. KG,37X0000000000224,
+DE,ASR,21W0000000001083,https://agsi.gie.eu/api?country=DE&company=37X0000000000224&facility=21W0000000001083,,UGS Berlin (decommissioned),37X0000000000224,21W0000000001083
+DE,SSO,37X000000000152S,https://agsi.gie.eu/api?country=DE&company=37X000000000152S,EDF Gas Deutschland,EDF Gas Deutschland GmbH,37X000000000152S,
+DE,ASF,37W000000000003M,https://agsi.gie.eu/api?country=DE&company=37X000000000152S&facility=37W000000000003M,,UGS Etzel EDF (VGS),37X000000000152S,37W000000000003M
+DE,SSO,11X0-0000-0667-8,https://agsi.gie.eu/api?country=DE&company=11X0-0000-0667-8,EnBW Etzel Speicher,EnBW Etzel Speicher GmbH,11X0-0000-0667-8,
+DE,ASF,11W0-0000-0432-M,https://agsi.gie.eu/api?country=DE&company=11X0-0000-0667-8&facility=11W0-0000-0432-M,,UGS Etzel EnBW (VGS),11X0-0000-0667-8,11W0-0000-0432-M
+DE,SSO,21X0000000010849,https://agsi.gie.eu/api?country=DE&company=21X0000000010849,Eneco Gasspeicher,Eneco Gasspeicher BV,21X0000000010849,
+DE,ASF,21W000000000012G,https://agsi.gie.eu/api?country=DE&company=21X0000000010849&facility=21W000000000012G,,UGS Enschede - Epe (Eneco),21X0000000010849,21W000000000012G
+DE,SSO,11XSWHANNOVERAG3,https://agsi.gie.eu/api?country=DE&company=11XSWHANNOVERAG3,enercity,enercity Speichervermarktungsgesellschaft mbH,11XSWHANNOVERAG3,
+DE,ASF,21Z0000000004002,https://agsi.gie.eu/api?country=DE&company=11XSWHANNOVERAG3&facility=21Z0000000004002,,UGS Ronnenberg-Empelde,11XSWHANNOVERAG3,21Z0000000004002
+DE,SSO,37X000000000049L,https://agsi.gie.eu/api?country=DE&company=37X000000000049L,Enovos Storage,Enovos Storage GmbH,37X000000000049L,
+DE,ASR,21W0000000001180,https://agsi.gie.eu/api?country=DE&company=37X000000000049L&facility=21W0000000001180,,UGS Frankenthal,37X000000000049L,21W0000000001180
+DE,SSO,21X000000001368W,https://agsi.gie.eu/api?country=DE&company=21X000000001368W,Equinor Storage Deutschland,Equinor Storage Deutschland GmbH,21X000000001368W,
+DE,ASF,21W000000000100J,https://agsi.gie.eu/api?country=DE&company=21X000000001368W&facility=21W000000000100J,,UGS Etzel EGL (Equinor Storage Deutschland),21X000000001368W,21W000000000100J
+DE,SSO,21X000000001297T,https://agsi.gie.eu/api?country=DE&company=21X000000001297T,Erdgasspeicher Peissen,Erdgasspeicher Peissen GmbH,21X000000001297T,
+DE,ASF,21W0000000000281,https://agsi.gie.eu/api?country=DE&company=21X000000001297T&facility=21W0000000000281,,UGS Katharina (historical data prior to 01/04/2026),21X000000001297T,21W0000000000281
+DE,SSO,21X000000001080H,https://agsi.gie.eu/api?country=DE&company=21X000000001080H,EKB,Etzel-Kavernenbetriebsgesellschaft GmbH & Co. KG,21X000000001080H,
+DE,ASF,21Z000000000291I,https://agsi.gie.eu/api?country=DE&company=21X000000001080H&facility=21Z000000000291I,,UGS Etzel EKB,21X000000001080H,21Z000000000291I
+DE,SSO,21X0000000011756,https://agsi.gie.eu/api?country=DE&company=21X0000000011756,EWE Gasspeicher,EWE Gasspeicher GmbH,21X0000000011756,
+DE,ASF,21W0000000001075,https://agsi.gie.eu/api?country=DE&company=21X0000000011756&facility=21W0000000001075,,UGS EWE-Zone L,21X0000000011756,21W0000000001075
+DE,ASF,21W000000000048W,https://agsi.gie.eu/api?country=DE&company=21X0000000011756&facility=21W000000000048W,,UGS Rüdersdorf H,21X0000000011756,21W000000000048W
+DE,ASF,21W000000000104B,https://agsi.gie.eu/api?country=DE&company=21X0000000011756&facility=21W000000000104B,,UGS Nüttermoor H-2,21X0000000011756,21W000000000104B
+DE,ASF,21W000000000103D,https://agsi.gie.eu/api?country=DE&company=21X0000000011756&facility=21W000000000103D,,UGS Nüttermoor H-3,21X0000000011756,21W000000000103D
+DE,ASF,21W0000000001067,https://agsi.gie.eu/api?country=DE&company=21X0000000011756&facility=21W0000000001067,,UGS Nüttermoor L GUD,21X0000000011756,21W0000000001067
+DE,ASF,21W0000000000508,https://agsi.gie.eu/api?country=DE&company=21X0000000011756&facility=21W0000000000508,,UGS Jemgum H (EWE),21X0000000011756,21W0000000000508
+DE,DSR,PRIOR_EWE_000001,https://agsi.gie.eu/api?country=DE&company=21X0000000011756&facility=PRIOR_EWE_000001,,UGS Nüttermoor H aggregated data prior to 7 April 2016,21X0000000011756,PRIOR_EWE_000001
+DE,ASF,37W000000000002O,https://agsi.gie.eu/api?country=DE&company=21X0000000011756&facility=37W000000000002O,,EWE H-Gas Zone,21X0000000011756,37W000000000002O
+DE,ASF,37W000000000112H,https://agsi.gie.eu/api?country=DE&company=21X0000000011756&facility=37W000000000112H,,UGS Nüttermoor H-5,21X0000000011756,37W000000000112H
+DE,SSO,21X0000000013805,https://agsi.gie.eu/api?country=DE&company=21X0000000013805,HanseWerk,HanseWerk AG,21X0000000013805,
+DE,ASF,21W000000000020H,https://agsi.gie.eu/api?country=DE&company=21X0000000013805&facility=21W000000000020H,,UGS Kraak,21X0000000013805,21W000000000020H
+DE,SSO,21X000000001140P,https://agsi.gie.eu/api?country=DE&company=21X000000001140P,MET Epe Speicher,MET Epe Speicher GmbH & Co. KG,21X000000001140P,
+DE,ASF,21W000000000097J,https://agsi.gie.eu/api?country=DE&company=21X000000001140P&facility=21W000000000097J,,UGS Epe (MET Epe Speicher),21X000000001140P,21W000000000097J
+DE,SSO,37X000000000047P,https://agsi.gie.eu/api?country=DE&company=37X000000000047P,MET Speicher,MET Speicher GmbH,37X000000000047P,
+DE,ASF,21W000000000055Z,https://agsi.gie.eu/api?country=DE&company=37X000000000047P&facility=21W000000000055Z,,UGS Etzel ESE (MET),37X000000000047P,21W000000000055Z
+DE,ASF,21W0000000000540,https://agsi.gie.eu/api?country=DE&company=37X000000000047P&facility=21W0000000000540,,UGS Reckrod,37X000000000047P,21W0000000000540
+DE,SSO,37X000000000042Z,https://agsi.gie.eu/api?country=DE&company=37X000000000042Z,MND Energy Storage Germany,MND Energy Storage Germany GmbH,37X000000000042Z,
+DE,,21W000000000064Y,https://agsi.gie.eu/api?country=DE&company=37X000000000042Z&facility=21W000000000064Y,,UGS Haehnlein (historical data prior to 01/04/2016),37X000000000042Z,21W000000000064Y
+DE,,21W0000000000621,https://agsi.gie.eu/api?country=DE&company=37X000000000042Z&facility=21W0000000000621,,UGS Stockstadt (historical data prior to 01/04/2016),37X000000000042Z,21W0000000000621
+DE,ASR,37Y000000000386Q,https://agsi.gie.eu/api?country=DE&company=37X000000000042Z&facility=37Y000000000386Q,,VGS Zone MND ESG (UGS Stockstadt + UGS Haehnlein),37X000000000042Z,37Y000000000386Q
+DE,SSO,21X0000000011748,https://agsi.gie.eu/api?country=DE&company=21X0000000011748,NAFTA Speicher Inzenham,NAFTA Speicher Inzenham GmbH,21X0000000011748,
+DE,DSR,21W0000000000192,https://agsi.gie.eu/api?country=DE&company=21X0000000011748&facility=21W0000000000192,,UGS Inzenham-West,21X0000000011748,21W0000000000192
+DE,SSO,37X0000000000119,https://agsi.gie.eu/api?country=DE&company=37X0000000000119,NUON Epe Gasspeicher,NUON Epe Gasspeicher GmbH,37X0000000000119,
+DE,DSR,21W000000000005D,https://agsi.gie.eu/api?country=DE&company=37X0000000000119&facility=21W000000000005D,,UGS Enschede - Epe (Nuon),37X0000000000119,21W000000000005D
+DE,SSO,21X000000001131Q,https://agsi.gie.eu/api?country=DE&company=21X000000001131Q,OMV Gas Storage Germany,OMV Gas Storage Germany GmbH,21X000000001131Q,
+DE,ASF,21W000000000056X,https://agsi.gie.eu/api?country=DE&company=21X000000001131Q&facility=21W000000000056X,,UGS Etzel ESE (OMV),21X000000001131Q,21W000000000056X
+DE,SSO,21X000000001262B,https://agsi.gie.eu/api?country=DE&company=21X000000001262B,RWE Gas Storage West,RWE Gas Storage West GmbH,21X000000001262B,
+DE,ASF,21W0000000000532,https://agsi.gie.eu/api?country=DE&company=21X000000001262B&facility=21W0000000000532,,UGS Epe-DE-RWEGSWEST (Epe-L prior to 1 April 2026),21X000000001262B,21W0000000000532
+DE,ASF,21W0000000000524,https://agsi.gie.eu/api?country=DE&company=21X000000001262B&facility=21W0000000000524,,UGS Epe-H-RWEGSWEST (historical data prior to 1 April 2017),21X000000001262B,21W0000000000524
+DE,DSR,21W000000000004F,https://agsi.gie.eu/api?country=DE&company=21X000000001262B&facility=21W000000000004F,,UGS Hoogstede-Kalle (decommissioned),21X000000001262B,21W000000000004F
+DE,ASF,21W0000000000516,https://agsi.gie.eu/api?country=DE&company=21X000000001262B&facility=21W0000000000516,,UGS Xanten-RWEGSWEST (historical data prior to 1 April 2017),21X000000001262B,21W0000000000516
+DE,ASF,21W0000000000265,https://agsi.gie.eu/api?country=DE&company=21X000000001262B&facility=21W0000000000265,,UGS STASSFURT-RWEGSWEST,21X000000001262B,21W0000000000265
+DE,ASF,21W000000000003H,https://agsi.gie.eu/api?country=DE&company=21X000000001262B&facility=21W000000000003H,,UGS Epe-NL-RWEGSWEST,21X000000001262B,21W000000000003H
+DE,ASF,21W000000000121B,https://agsi.gie.eu/api?country=DE&company=21X000000001262B&facility=21W000000000121B,,INNEXPOOL-RWEGSW,21X000000001262B,21W000000000121B
+DE,SSO,37X0000000002964,https://agsi.gie.eu/api?country=DE&company=37X0000000002964,SEFE Storage (Germany),SEFE Storage GmbH,37X0000000002964,
+DE,DSR,21Z000000000271O,https://agsi.gie.eu/api?country=DE&company=37X0000000002964&facility=21Z000000000271O,,UGS Rehden,37X0000000002964,21Z000000000271O
+DE,ASF,21W0000000001148,https://agsi.gie.eu/api?country=DE&company=37X0000000002964&facility=21W0000000001148,,UGS Jemgum H (SEFE Storage),37X0000000002964,21W0000000001148
+DE,DSR,21W0000000001261,https://agsi.gie.eu/api?country=DE&company=37X0000000002964&facility=21W0000000001261,,"VSP NORD (Rehden, Jemgum)",37X0000000002964,21W0000000001261
+DE,SSO,21X000000001072G,https://agsi.gie.eu/api?country=DE&company=21X000000001072G,Storengy Deutschland,Storengy Deutschland GmbH,21X000000001072G,
+DE,DSR,21W000000000093R,https://agsi.gie.eu/api?country=DE&company=21X000000001072G&facility=21W000000000093R,,UGS Uelsen,21X000000001072G,21W000000000093R
+DE,ASF,21W000000000092T,https://agsi.gie.eu/api?country=DE&company=21X000000001072G&facility=21W000000000092T,,UGS Harsefeld,21X000000001072G,21W000000000092T
+DE,ASF,21W0000000000273,https://agsi.gie.eu/api?country=DE&company=21X000000001072G&facility=21W0000000000273,,UGS Peckensen,21X000000001072G,21W0000000000273
+DE,DSR,21W000000000091V,https://agsi.gie.eu/api?country=DE&company=21X000000001072G&facility=21W000000000091V,,UGS Fronhofen (decommissioned),21X000000001072G,21W000000000091V
+DE,ASF,21W000000000090X,https://agsi.gie.eu/api?country=DE&company=21X000000001072G&facility=21W000000000090X,,UGS Lesum,21X000000001072G,21W000000000090X
+DE,DSR,21W000000000089I,https://agsi.gie.eu/api?country=DE&company=21X000000001072G&facility=21W000000000089I,,UGS Schmidhausen,21X000000001072G,21W000000000089I
+DE,SSO,37X000000000051Y,https://agsi.gie.eu/api?country=DE&company=37X000000000051Y,SWKiel Speicher,SWKiel Speicher GmbH ,37X000000000051Y,
+DE,DSR,21W000000000058T,https://agsi.gie.eu/api?country=DE&company=37X000000000051Y&facility=21W000000000058T,,UGS Kiel Rönne (historical data Hansewerk prior to 01/04/2020),37X000000000051Y,21W000000000058T
+DE,ASF,21W0000000001164,https://agsi.gie.eu/api?country=DE&company=37X000000000051Y&facility=21W0000000001164,,UGS Kiel-Rönne,37X000000000051Y,21W0000000001164
+DE,SSO,21X000000001307F,https://agsi.gie.eu/api?country=DE&company=21X000000001307F,TEP,TEP Thüringer Energie Speichergesellschaft mbH,21X000000001307F,
+DE,,21W000000000030E,https://agsi.gie.eu/api?country=DE&company=21X000000001307F&facility=21W000000000030E,,UGS Allmenhausen,21X000000001307F,21W000000000030E
+DE,DSR,37W0000000001088,https://agsi.gie.eu/api?country=DE&company=21X000000001307F&facility=37W0000000001088,,"TEP Storage Hub (Allmenhausen, Kirchheiligen)",21X000000001307F,37W0000000001088
+DE,SSO,21X000000001310Q,https://agsi.gie.eu/api?country=DE&company=21X000000001310Q,Trianel Gasspeicher Epe,Trianel Gasspeicher Epe GmbH & Co. KG,21X000000001310Q,
+DE,ASF,21W000000000085Q,https://agsi.gie.eu/api?country=DE&company=21X000000001310Q&facility=21W000000000085Q,,UGS Epe Trianel,21X000000001310Q,21W000000000085Q
+DE,SSO,21X000000001127H,https://agsi.gie.eu/api?country=DE&company=21X000000001127H,Uniper Energy Storage,Uniper Energy Storage GmbH,21X000000001127H,
+DE,ASF,21W000000000067S,https://agsi.gie.eu/api?country=DE&company=21X000000001127H&facility=21W000000000067S,,UGS Krummhorn (decommissioned),21X000000001127H,21W000000000067S
+DE,ASF,21W000000000066U,https://agsi.gie.eu/api?country=DE&company=21X000000001127H&facility=21W000000000066U,,UGS Epe Uniper H-Gas,21X000000001127H,21W000000000066U
+DE,ASF,21W000000000065W,https://agsi.gie.eu/api?country=DE&company=21X000000001127H&facility=21W000000000065W,,UGS Epe Uniper L-Gas,21X000000001127H,21W000000000065W
+DE,DSR,21W0000000000613,https://agsi.gie.eu/api?country=DE&company=21X000000001127H&facility=21W0000000000613,,UGS Bierwang,21X000000001127H,21W0000000000613
+DE,DSR,21W0000000000605,https://agsi.gie.eu/api?country=DE&company=21X000000001127H&facility=21W0000000000605,,UGS Breitbrunn,21X000000001127H,21W0000000000605
+DE,ASF,21W000000000059R,https://agsi.gie.eu/api?country=DE&company=21X000000001127H&facility=21W000000000059R,,UGS Etzel Erdgas Lager EGL,21X000000001127H,21W000000000059R
+DE,ASF,21W0000000000168,https://agsi.gie.eu/api?country=DE&company=21X000000001127H&facility=21W0000000000168,,UGS Etzel ESE (Uniper Energy Storage),21X000000001127H,21W0000000000168
+DE,ASR,21W000000000083U,https://agsi.gie.eu/api?country=DE&company=21X000000001127H&facility=21W000000000083U,,UGS Eschenfelden (decommissioned),21X000000001127H,21W000000000083U
+DE,SSO,21X000000001138C,https://agsi.gie.eu/api?country=DE&company=21X000000001138C,VNG Gasspeicher GmbH (6),VNG Gasspeicher GmbH,21X000000001138C,
+DE,ASF,21W000000000120D,https://agsi.gie.eu/api?country=DE&company=21X000000001138C&facility=21W000000000120D,,UGS Etzel ESE (VGS),21X000000001138C,21W000000000120D
+DE,GRP,21W0000000001091,https://agsi.gie.eu/api?country=DE&company=21X000000001138C&facility=21W0000000001091,,VGS VTP Storage GPL,21X000000001138C,21W0000000001091
+DE,GRP,21W0000000000427,https://agsi.gie.eu/api?country=DE&company=21X000000001138C&facility=21W0000000000427,,"VGS Storage Hub (Bernburg, Bad Lauchstädt, Katharina)",21X000000001138C,21W0000000000427
+DE,DSR,21W000000000023B,https://agsi.gie.eu/api?country=DE&company=21X000000001138C&facility=21W000000000023B,,UGS Kirchheiligen (historical data prior to 31 March 2018),21X000000001138C,21W000000000023B
+DE,GRP,21W000000000128Y,https://agsi.gie.eu/api?country=DE&company=21X000000001138C&facility=21W000000000128Y,,UGS Jemgum H (VGS) (historical data prior to 1 April 2025),21X000000001138C,21W000000000128Y
+HU,SSO,21X0000000013643,https://agsi.gie.eu/api?country=HU&company=21X0000000013643,HEXUM,HEXUM Földgáz Zrt.,21X0000000013643,
+HU,DSR,21W000000000086O,https://agsi.gie.eu/api?country=HU&company=21X0000000013643&facility=21W000000000086O,,UGS Szöreg-1,21X0000000013643,21W000000000086O
+HU,SSO,21X0000000013635,https://agsi.gie.eu/api?country=HU&company=21X0000000013635,HGS (9),Hungarian Gas Storage,21X0000000013635,
+HU,DSR,21W000000000087M,https://agsi.gie.eu/api?country=HU&company=21X0000000013635&facility=21W000000000087M,,"VGS MFGT (Pusztaederics, Zsana-Nord, Kardoskút-Pusztaszolos, Hajdúszoboszló)",21X0000000013635,21W000000000087M
+IE,SSO,47X0000000000584,https://agsi.gie.eu/api?country=IE&company=47X0000000000584,Kinsale Energy,PSE Kinsale Energy Limited,47X0000000000584,
+IE,DSR,47W000000000245J,https://agsi.gie.eu/api?country=IE&company=47X0000000000584&facility=47W000000000245J,,UGS Kinsale Southwest (decommissioned),47X0000000000584,47W000000000245J
+IT,SSO,21X0000000013651,https://agsi.gie.eu/api?country=IT&company=21X0000000013651,Edison Stoccaggio  (7),Edison Stoccaggio S.p.A.,21X0000000013651,
+IT,DSR,21W000000000095N,https://agsi.gie.eu/api?country=IT&company=21X0000000013651&facility=21W000000000095N,,"VGS Edison Stoccaggio (Collalto, Cellino, San Potito & Cotignola) - Historical data prior to 1 Mar 2025",21X0000000013651,21W000000000095N
+IT,SSO,59X4-IGSTORAGE-T,https://agsi.gie.eu/api?country=IT&company=59X4-IGSTORAGE-T,IGS (7),IGS S.p.A.,59X4-IGSTORAGE-T,
+IT,DSR,59W-IGSTORAGE-0Q,https://agsi.gie.eu/api?country=IT&company=59X4-IGSTORAGE-T&facility=59W-IGSTORAGE-0Q,,UGS Cornegliano,59X4-IGSTORAGE-T,59W-IGSTORAGE-0Q
+IT,SSO,21X-IT-A-A0A0A-7,https://agsi.gie.eu/api?country=IT&company=21X-IT-A-A0A0A-7,Stogit Adriatica (SNAM),Stogit Adriatica S.p.A.,21X-IT-A-A0A0A-7,
+IT,SSO,21X000000001250I,https://agsi.gie.eu/api?country=IT&company=21X000000001250I,Stogit (7),Stogit S.p.A.,21X000000001250I,
+IT,DSR,21Z000000000274I,https://agsi.gie.eu/api?country=IT&company=21X000000001250I&facility=21Z000000000274I,,"VGS HUB1 (Fiume Treste, Bordolano, Sabbioncello, Minerbio, Sergnano, Ripalta, Cortemaggiore, Brugherio, Settala)",21X000000001250I,21Z000000000274I
+IT,GRP,21W000000000095N,https://agsi.gie.eu/api?country=IT&company=21X000000001250I&facility=21W000000000095N,,"VGS HUB2 (Collalto, Cellino, San Potito & Cotignola) (7)",21X000000001250I,21W000000000095N
+LV,SSO,21X000000001379R,https://agsi.gie.eu/api?country=LV&company=21X000000001379R,AS Conexus Baltic Grid,JSC Conexus Baltic Grid,21X000000001379R,
+LV,ASR,21W000000000113A,https://agsi.gie.eu/api?country=LV&company=21X000000001379R&facility=21W000000000113A,,UGS Incukalns,21X000000001379R,21W000000000113A
+NL,SSO,21X000000001057C,https://agsi.gie.eu/api?country=NL&company=21X000000001057C,EnergyStock,EnergyStock BV,21X000000001057C,
+NL,ASF,21W000000000006B,https://agsi.gie.eu/api?country=NL&company=21X000000001057C&facility=21W000000000006B,,UGS EnergyStock,21X000000001057C,21W000000000006B
+NL,SSO,21X0000000011756,https://agsi.gie.eu/api?country=NL&company=21X0000000011756,EWE Gasspeicher (NL) (5) (8),EWE Gasspeicher GmbH,21X0000000011756,
+NL,ASF,21W0000000001059,https://agsi.gie.eu/api?country=NL&company=21X0000000011756&facility=21W0000000001059,,UGS Nüttermoor H-1 (historical data prior to 1 April 2025),21X0000000011756,21W0000000001059
+NL,ASF,37W000000000105E,https://agsi.gie.eu/api?country=NL&company=21X0000000011756&facility=37W000000000105E,,UGS Nüttermoor H-4,21X0000000011756,37W000000000105E
+NL,SSO,21X000000001075A,https://agsi.gie.eu/api?country=NL&company=21X000000001075A,NAM,Nederlandse Aardolie Maatschappij B.V.,21X000000001075A,
+NL,DSR,21W000000000001L,https://agsi.gie.eu/api?country=NL&company=21X000000001075A&facility=21W000000000001L,,UGS Grijpskerk L-gas,21X000000001075A,21W000000000001L
+NL,DSR,21W000000000015A,https://agsi.gie.eu/api?country=NL&company=21X000000001075A&facility=21W000000000015A,,UGS Norg (Langelo) L-gas,21X000000001075A,21W000000000015A
+NL,SSO,21X000000001120V,https://agsi.gie.eu/api?country=NL&company=21X000000001120V,TAQA Gas Storage,TAQA Gas Storage B.V.,21X000000001120V,
+NL,DSR,21W0000000000087,https://agsi.gie.eu/api?country=NL&company=21X000000001120V&facility=21W0000000000087,,UGS Bergermeer,21X000000001120V,21W0000000000087
+NL,SSO,21X0000000013732,https://agsi.gie.eu/api?country=NL&company=21X0000000013732,TAQA Piek Gas,TAQA Piek Gas B.V.,21X0000000013732,
+NL,DSR,21W000000000002J,https://agsi.gie.eu/api?country=NL&company=21X0000000013732&facility=21W000000000002J,,UGS Alkmaar,21X0000000013732,21W000000000002J
+PL,SSO,53XPL000000OSMP5,https://agsi.gie.eu/api?country=PL&company=53XPL000000OSMP5,GSP,Gas Storage Poland sp. z o.o.,53XPL000000OSMP5,
+PL,DSR,21Z000000000382F,https://agsi.gie.eu/api?country=PL&company=53XPL000000OSMP5&facility=21Z000000000382F,,"VGS GIM Sanok (Brzeznica, Husow, Strachocina, Swarzow)",53XPL000000OSMP5,21Z000000000382F
+PL,ASF,21Z000000000383D,https://agsi.gie.eu/api?country=PL&company=53XPL000000OSMP5&facility=21Z000000000383D,,"VGS GIM Kawerna (Kosakowo, Mogilno)",53XPL000000OSMP5,21Z000000000383D
+PL,DSR,21Z000000000381H,https://agsi.gie.eu/api?country=PL&company=53XPL000000OSMP5&facility=21Z000000000381H,,UGS Wierzchowice,53XPL000000OSMP5,21Z000000000381H
+PL,,PRIOR_OSM_000001,https://agsi.gie.eu/api?country=PL&company=53XPL000000OSMP5&facility=PRIOR_OSM_000001,,GSP historical data prior to 4 Feb 2014,53XPL000000OSMP5,PRIOR_OSM_000001
+PT,SSO,21X0000000013627,https://agsi.gie.eu/api?country=PT&company=21X0000000013627,REN Armazenagem,REN Armazenagem S.A.,21X0000000013627,
+PT,ASF,16ZAS01--------8,https://agsi.gie.eu/api?country=PT&company=21X0000000013627&facility=16ZAS01--------8,,UGS Carriço,21X0000000013627,16ZAS01--------8
+RO,SSO,21X000000001300T,https://agsi.gie.eu/api?country=RO&company=21X000000001300T,Depomures,Depomures SA,21X000000001300T,
+RO,DSR,21Z000000000309P,https://agsi.gie.eu/api?country=RO&company=21X000000001300T&facility=21Z000000000309P,,UGS Târgu Mureş,21X000000001300T,21Z000000000309P
+RO,SSO,21X-DEPOGAZ-AGSI,https://agsi.gie.eu/api?country=RO&company=21X-DEPOGAZ-AGSI,Depogaz Ploiești,SNGN ROMGAZ SA FILIALA DE INMAGAZINARE GN DEPOGAZ PLOIESTI SRL / AGSI+,21X-DEPOGAZ-AGSI,
+RO,DSR,21Z0000000003103,https://agsi.gie.eu/api?country=RO&company=21X-DEPOGAZ-AGSI&facility=21Z0000000003103,,UGS Urziceni,21X-DEPOGAZ-AGSI,21Z0000000003103
+RO,DSR,21Z000000000313Y,https://agsi.gie.eu/api?country=RO&company=21X-DEPOGAZ-AGSI&facility=21Z000000000313Y,,UGS Bilciuresti,21X-DEPOGAZ-AGSI,21Z000000000313Y
+RO,DSR,21Z0000000003111,https://agsi.gie.eu/api?country=RO&company=21X-DEPOGAZ-AGSI&facility=21Z0000000003111,,UGS Bălăceanca ,21X-DEPOGAZ-AGSI,21Z0000000003111
+RO,DSR,21Z000000000314W,https://agsi.gie.eu/api?country=RO&company=21X-DEPOGAZ-AGSI&facility=21Z000000000314W,,UGS Sărmășel ,21X-DEPOGAZ-AGSI,21Z000000000314W
+RO,DSR,21Z000000000315U,https://agsi.gie.eu/api?country=RO&company=21X-DEPOGAZ-AGSI&facility=21Z000000000315U,,UGS Ghercesti,21X-DEPOGAZ-AGSI,21Z000000000315U
+RO,DSR,21Z000000000316S,https://agsi.gie.eu/api?country=RO&company=21X-DEPOGAZ-AGSI&facility=21Z000000000316S,,UGS Cetatea de Baltă ,21X-DEPOGAZ-AGSI,21Z000000000316S
+SK,SSO,42X-NAFTA-SK---U,https://agsi.gie.eu/api?country=SK&company=42X-NAFTA-SK---U,Nafta,Nafta a.s.,42X-NAFTA-SK---U,
+SK,DSR,21W000000000088K,https://agsi.gie.eu/api?country=SK&company=42X-NAFTA-SK---U&facility=21W000000000088K,,UGS Complex Láb,42X-NAFTA-SK---U,21W000000000088K
+SK,SSO,42X-POZAGAS-SK-V,https://agsi.gie.eu/api?country=SK&company=42X-POZAGAS-SK-V,Pozagas,Pozagas a.s.,42X-POZAGAS-SK-V,
+SK,DSR,21W000000000047Y,https://agsi.gie.eu/api?country=SK&company=42X-POZAGAS-SK-V&facility=21W000000000047Y,,UGS Lab IV - Pozagas,42X-POZAGAS-SK-V,21W000000000047Y
+ES,SSO,21X0000000013368,https://agsi.gie.eu/api?country=ES&company=21X0000000013368,Enagás GTS,Enagas GTS S.A.U,21X0000000013368,
+ES,DSR,21W000000000032A,https://agsi.gie.eu/api?country=ES&company=21X0000000013368&facility=21W000000000032A,,"VGS Enagás Basic Underground Storage (Serrablo, Yela, Gaviota, Marismas)",21X0000000013368,21W000000000032A
+SE,SSO,21X-SE-A-A0A0A-F,https://agsi.gie.eu/api?country=SE&company=21X-SE-A-A0A0A-F,Swedegas,Swedegas AB,21X-SE-A-A0A0A-F,
+SE,SRC,21W0000000000435,https://agsi.gie.eu/api?country=SE&company=21X-SE-A-A0A0A-F&facility=21W0000000000435,,UGS Skallen,21X-SE-A-A0A0A-F,21W0000000000435
+GB,SSO,55XHUMBLYGROVE1H,https://agsi.gie.eu/api?country=GB&company=55XHUMBLYGROVE1H,Humbly Grove Energy,Humbly Grove Energy Ltd,55XHUMBLYGROVE1H,
+GB,,55WHUMBLY1GROVER,https://agsi.gie.eu/api?country=GB&company=55XHUMBLYGROVE1H&facility=55WHUMBLY1GROVER,,UGS Humbly Grove,55XHUMBLYGROVE1H,55WHUMBLY1GROVER
+GB,SSO,23X--140207-SSE9,https://agsi.gie.eu/api?country=GB&company=23X--140207-SSE9,SSE Gas Storage,SSE Gas Storage,23X--140207-SSE9,
+GB,ASF,55WATWICK-SSE00J,https://agsi.gie.eu/api?country=GB&company=23X--140207-SSE9&facility=55WATWICK-SSE00J,,UGS Hornsea (Atwick),23X--140207-SSE9,55WATWICK-SSE00J
+GB,ASF,55WALDBOROUGH00H,https://agsi.gie.eu/api?country=GB&company=23X--140207-SSE9&facility=55WALDBOROUGH00H,,UGS Aldbrough I,23X--140207-SSE9,55WALDBOROUGH00H
+GB,SSO,48XSTORENGYUK01P,https://agsi.gie.eu/api?country=GB&company=48XSTORENGYUK01P,Storengy UK,Storengy UK,48XSTORENGYUK01P,
+GB,ASF,21W000000000101H,https://agsi.gie.eu/api?country=GB&company=48XSTORENGYUK01P&facility=21W000000000101H,,UGS Stublach,48XSTORENGYUK01P,21W000000000101H
+GB,SSO,21X0000000013716,https://agsi.gie.eu/api?country=GB&company=21X0000000013716,Uniper Energy Storage Ltd,Uniper Energy Storage Limited,21X0000000013716,
+GB,ASF,21W000000000112C,https://agsi.gie.eu/api?country=GB&company=21X0000000013716&facility=21W000000000112C,,UGS Holford,21X0000000013716,21W000000000112C
+UA,SSO,21X0000000013279,https://agsi.gie.eu/api?country=UA&company=21X0000000013279,Ukrtransgaz,PJSC “UKRTRANSGAZ”,21X0000000013279,
+UA,DSR,VGS--UGS-UKRAINE,https://agsi.gie.eu/api?country=UA&company=21X0000000013279&facility=VGS--UGS-UKRAINE,,VGS Ukraine (all storage facilities),21X0000000013279,VGS--UGS-UKRAINE
+GB*,SSO,55XHUMBLYGROVE1H,https://agsi.gie.eu/api?country=GB*&company=55XHUMBLYGROVE1H,Humbly Grove Energy (Post-Brexit),Humbly Grove Energy Ltd,55XHUMBLYGROVE1H,
+GB*,DSR,55WHUMBLY1GROVER,https://agsi.gie.eu/api?country=GB*&company=55XHUMBLYGROVE1H&facility=55WHUMBLY1GROVER,,UGS Humbly Grove (Post-Brexit),55XHUMBLYGROVE1H,55WHUMBLY1GROVER
+GB*,SSO,23X--140207-SSE9,https://agsi.gie.eu/api?country=GB*&company=23X--140207-SSE9,SSE Gas Storage (Post-Brexit),SSE Gas Storage,23X--140207-SSE9,
+GB*,ASF,55WATWICK-SSE00J,https://agsi.gie.eu/api?country=GB*&company=23X--140207-SSE9&facility=55WATWICK-SSE00J,,UGS Hornsea (Atwick) (Post-Brexit),23X--140207-SSE9,55WATWICK-SSE00J
+GB*,ASF,55WALDBOROUGH00H,https://agsi.gie.eu/api?country=GB*&company=23X--140207-SSE9&facility=55WALDBOROUGH00H,,UGS Aldbrough I (Post-Brexit),23X--140207-SSE9,55WALDBOROUGH00H
+GB*,SSO,48XSTORENGYUK01P,https://agsi.gie.eu/api?country=GB*&company=48XSTORENGYUK01P,Storengy UK (Post-Brexit),Storengy UK,48XSTORENGYUK01P,
+GB*,ASF,21W000000000101H,https://agsi.gie.eu/api?country=GB*&company=48XSTORENGYUK01P&facility=21W000000000101H,,UGS Stublach (Post-Brexit),48XSTORENGYUK01P,21W000000000101H
+GB*,SSO,21X0000000013716,https://agsi.gie.eu/api?country=GB*&company=21X0000000013716,Uniper Energy Storage Ltd (Post-Brexit),Uniper Energy Storage Limited,21X0000000013716,
+GB*,ASF,21W000000000112C,https://agsi.gie.eu/api?country=GB*&company=21X0000000013716&facility=21W000000000112C,,UGS Holford (Post-Brexit),21X0000000013716,21W000000000112C

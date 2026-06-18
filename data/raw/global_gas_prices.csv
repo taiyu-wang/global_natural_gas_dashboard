@@ -1,0 +1,4 @@
+period,marker,contract,price_usd_mmbtu,source,source_notes
+2026-06-04,TTF,front_month,16.720248,TankerMap,"Latest TTF page value converted from USD/1,000 m3 to USD/MMBtu."
+2026-06-04,JKM,front_month,18.815129,TankerMap,"Latest JKM page value converted from USD/1,000 m3 to USD/MMBtu."
+2026-06-04,TTF,winter,14.906697,DBnomics ICE Dutch TTF Gas Futures,Winter observation date 2026-06-03; EUR/MWh converted to USD/MMBtu with EURUSD=1.09.

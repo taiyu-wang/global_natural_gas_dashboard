@@ -1,0 +1,278 @@
+market,period,geography_code,geography,production_metric,scenario,is_projection,production_bcf_d,production_twh_d,source_series,source_description,method
+US,2021-05,NUS,U.S.,Dry Production,actual,false,94.210677,27.610495,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2021-06,NUS,U.S.,Dry Production,actual,false,93.873233,27.511599,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2021-07,NUS,U.S.,Dry Production,actual,false,94.760258,27.771561,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2021-08,NUS,U.S.,Dry Production,actual,false,95.041032,27.853848,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2021-09,NUS,U.S.,Dry Production,actual,false,95.686233,28.042938,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2021-10,NUS,U.S.,Dry Production,actual,false,97.205645,28.488235,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2021-11,NUS,U.S.,Dry Production,actual,false,98.302733,28.809761,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2021-12,NUS,U.S.,Dry Production,actual,false,99.131097,29.052531,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2022-01,NUS,U.S.,Dry Production,actual,false,95.189387,27.897327,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2022-02,NUS,U.S.,Dry Production,actual,false,96.099821,28.164149,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2022-03,NUS,U.S.,Dry Production,actual,false,97.676839,28.626329,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2022-05,NUS,U.S.,Dry Production,actual,false,98.706226,28.928013,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2022-06,NUS,U.S.,Dry Production,actual,false,99.000967,29.014393,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2022-07,NUS,U.S.,Dry Production,actual,false,99.790581,29.245807,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2022-08,NUS,U.S.,Dry Production,actual,false,100.438065,29.435566,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2022-09,NUS,U.S.,Dry Production,actual,false,101.995233,29.891928,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2022-10,NUS,U.S.,Dry Production,actual,false,101.813968,29.838805,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2022-11,NUS,U.S.,Dry Production,actual,false,101.9417,29.876239,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2022-12,NUS,U.S.,Dry Production,actual,false,100.477613,29.447157,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2023-01,NUS,U.S.,Dry Production,actual,false,102.052452,29.908698,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2023-02,NUS,U.S.,Dry Production,actual,false,101.649857,29.790708,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2023-03,NUS,U.S.,Dry Production,actual,false,103.107194,30.217813,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2023-05,NUS,U.S.,Dry Production,actual,false,103.104355,30.216981,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2023-06,NUS,U.S.,Dry Production,actual,false,101.904567,29.865357,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2023-07,NUS,U.S.,Dry Production,actual,false,102.681839,30.093153,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2023-08,NUS,U.S.,Dry Production,actual,false,103.306387,30.276191,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2023-09,NUS,U.S.,Dry Production,actual,false,103.515533,30.337486,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2023-10,NUS,U.S.,Dry Production,actual,false,103.622742,30.368905,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2023-11,NUS,U.S.,Dry Production,actual,false,105.204867,30.832582,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2023-12,NUS,U.S.,Dry Production,actual,false,105.348194,30.874587,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2024-01,NUS,U.S.,Dry Production,actual,false,101.764774,29.824387,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2024-02,NUS,U.S.,Dry Production,actual,false,104.568862,30.646187,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2024-03,NUS,U.S.,Dry Production,actual,false,102.309806,29.984121,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2024-04,NUS,U.S.,Dry Production,actual,false,101.353067,29.703728,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2024-05,NUS,U.S.,Dry Production,actual,false,101.509258,29.749503,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2024-06,NUS,U.S.,Dry Production,actual,false,102.729033,30.106985,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2024-07,NUS,U.S.,Dry Production,actual,false,104.033387,30.489254,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2024-08,NUS,U.S.,Dry Production,actual,false,103.065194,30.205504,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2024-09,NUS,U.S.,Dry Production,actual,false,102.342967,29.993839,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2024-10,NUS,U.S.,Dry Production,actual,false,103.768968,30.41176,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2024-11,NUS,U.S.,Dry Production,actual,false,103.785767,30.416683,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2024-12,NUS,U.S.,Dry Production,actual,false,105.681194,30.97218,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2025-01,NUS,U.S.,Dry Production,actual,false,104.282161,30.562163,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2025-02,NUS,U.S.,Dry Production,actual,false,104.869321,30.734243,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2025-03,NUS,U.S.,Dry Production,actual,false,107.318355,31.451985,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2025-05,NUS,U.S.,Dry Production,actual,false,106.543581,31.224921,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2025-06,NUS,U.S.,Dry Production,actual,false,107.5301,31.514042,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2025-07,NUS,U.S.,Dry Production,actual,false,108.050903,31.666675,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2025-08,NUS,U.S.,Dry Production,actual,false,108.650032,31.842262,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2025-09,NUS,U.S.,Dry Production,actual,false,108.279133,31.733562,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2025-10,NUS,U.S.,Dry Production,actual,false,107.332097,31.456013,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2025-11,NUS,U.S.,Dry Production,actual,false,110.2772,32.31914,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2025-12,NUS,U.S.,Dry Production,actual,false,111.628806,32.715257,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2026-01,NUS,U.S.,Dry Production,actual,false,108.491645,31.795844,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2026-02,NUS,U.S.,Dry Production,actual,false,110.004929,32.239344,N9070US2,U.S. Dry Natural Gas Production (MMcf),EIA monthly actual
+US,2026-03,NUS,U.S.,Dry Production,baseline,true,110.481826,32.37911,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-03,NUS,U.S.,Dry Production,low,true,109.704976,32.151437,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-03,NUS,U.S.,Dry Production,high,true,111.258676,32.606783,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-04,NUS,U.S.,Dry Production,baseline,true,110.958724,32.518875,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-04,NUS,U.S.,Dry Production,low,true,109.405023,32.063529,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-04,NUS,U.S.,Dry Production,high,true,112.512424,32.974221,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-05,NUS,U.S.,Dry Production,baseline,true,111.435621,32.65864,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-05,NUS,U.S.,Dry Production,low,true,109.105071,31.975621,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-05,NUS,U.S.,Dry Production,high,true,113.766171,33.341659,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-06,NUS,U.S.,Dry Production,baseline,true,111.912518,32.798405,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-06,NUS,U.S.,Dry Production,low,true,108.805118,31.887714,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-06,NUS,U.S.,Dry Production,high,true,115.019919,33.709097,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-07,NUS,U.S.,Dry Production,baseline,true,112.389416,32.93817,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-07,NUS,U.S.,Dry Production,low,true,108.505165,31.799806,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-07,NUS,U.S.,Dry Production,high,true,116.273666,34.076535,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-08,NUS,U.S.,Dry Production,baseline,true,112.866313,33.077936,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-08,NUS,U.S.,Dry Production,low,true,108.205212,31.711898,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-08,NUS,U.S.,Dry Production,high,true,117.527414,34.443973,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-09,NUS,U.S.,Dry Production,baseline,true,113.34321,33.217701,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-09,NUS,U.S.,Dry Production,low,true,107.905259,31.623991,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-09,NUS,U.S.,Dry Production,high,true,118.781161,34.811411,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-10,NUS,U.S.,Dry Production,baseline,true,113.820108,33.357466,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-10,NUS,U.S.,Dry Production,low,true,107.605307,31.536083,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-10,NUS,U.S.,Dry Production,high,true,120.034909,35.178849,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-11,NUS,U.S.,Dry Production,baseline,true,114.297005,33.497231,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-11,NUS,U.S.,Dry Production,low,true,107.305354,31.448175,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-11,NUS,U.S.,Dry Production,high,true,121.288656,35.546287,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-12,NUS,U.S.,Dry Production,baseline,true,114.773902,33.636996,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-12,NUS,U.S.,Dry Production,low,true,107.005401,31.360267,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-12,NUS,U.S.,Dry Production,high,true,122.542404,35.913725,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2027-01,NUS,U.S.,Dry Production,baseline,true,115.2508,33.776761,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2027-01,NUS,U.S.,Dry Production,low,true,106.705448,31.27236,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2027-01,NUS,U.S.,Dry Production,high,true,123.796151,36.281163,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2027-02,NUS,U.S.,Dry Production,baseline,true,115.727697,33.916527,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2027-02,NUS,U.S.,Dry Production,low,true,106.405495,31.184452,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2027-02,NUS,U.S.,Dry Production,high,true,125.049899,36.648601,N9070US2,U.S. Dry Natural Gas Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2021-05,NUS,U.S.,Gross Withdrawals,actual,false,113.703871,33.3234,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2021-06,NUS,U.S.,Gross Withdrawals,actual,false,112.991633,33.114663,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2021-07,NUS,U.S.,Gross Withdrawals,actual,false,113.183226,33.170814,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2021-08,NUS,U.S.,Gross Withdrawals,actual,false,114.029742,33.418904,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2021-09,NUS,U.S.,Gross Withdrawals,actual,false,114.690767,33.612632,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2021-10,NUS,U.S.,Gross Withdrawals,actual,false,116.546387,34.156462,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2021-11,NUS,U.S.,Gross Withdrawals,actual,false,118.815333,34.821426,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2021-12,NUS,U.S.,Gross Withdrawals,actual,false,119.985355,35.164326,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2022-01,NUS,U.S.,Gross Withdrawals,actual,false,115.921387,33.973292,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2022-02,NUS,U.S.,Gross Withdrawals,actual,false,116.787679,34.227177,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2022-03,NUS,U.S.,Gross Withdrawals,actual,false,118.227613,34.649181,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2022-05,NUS,U.S.,Gross Withdrawals,actual,false,118.790935,34.814275,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2022-06,NUS,U.S.,Gross Withdrawals,actual,false,118.494733,34.727467,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2022-07,NUS,U.S.,Gross Withdrawals,actual,false,119.873194,35.131455,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2022-08,NUS,U.S.,Gross Withdrawals,actual,false,119.855387,35.126236,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2022-09,NUS,U.S.,Gross Withdrawals,actual,false,121.934367,35.735527,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2022-10,NUS,U.S.,Gross Withdrawals,actual,false,122.573129,35.92273,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2022-11,NUS,U.S.,Gross Withdrawals,actual,false,123.4403,36.176873,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2022-12,NUS,U.S.,Gross Withdrawals,actual,false,121.398806,35.578569,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2023-01,NUS,U.S.,Gross Withdrawals,actual,false,123.902355,36.312288,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2023-02,NUS,U.S.,Gross Withdrawals,actual,false,123.428571,36.173436,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2023-03,NUS,U.S.,Gross Withdrawals,actual,false,124.415548,36.462691,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2023-05,NUS,U.S.,Gross Withdrawals,actual,false,124.485581,36.483215,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2023-06,NUS,U.S.,Gross Withdrawals,actual,false,122.9181,36.023831,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2023-07,NUS,U.S.,Gross Withdrawals,actual,false,122.588871,35.927343,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2023-08,NUS,U.S.,Gross Withdrawals,actual,false,122.815935,35.99389,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2023-09,NUS,U.S.,Gross Withdrawals,actual,false,124.092133,36.367907,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2023-10,NUS,U.S.,Gross Withdrawals,actual,false,125.035258,36.64431,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2023-11,NUS,U.S.,Gross Withdrawals,actual,false,127.075267,37.242179,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2023-12,NUS,U.S.,Gross Withdrawals,actual,false,127.814613,37.458861,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2024-01,NUS,U.S.,Gross Withdrawals,actual,false,124.961968,36.622831,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2024-02,NUS,U.S.,Gross Withdrawals,actual,false,127.607207,37.398076,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2024-03,NUS,U.S.,Gross Withdrawals,actual,false,124.82829,36.583654,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2024-04,NUS,U.S.,Gross Withdrawals,actual,false,123.769233,36.273274,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2024-05,NUS,U.S.,Gross Withdrawals,actual,false,123.53,36.203162,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2024-06,NUS,U.S.,Gross Withdrawals,actual,false,124.415733,36.462745,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2024-07,NUS,U.S.,Gross Withdrawals,actual,false,125.637226,36.82073,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2024-08,NUS,U.S.,Gross Withdrawals,actual,false,124.415452,36.462663,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2024-09,NUS,U.S.,Gross Withdrawals,actual,false,123.527167,36.202331,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2024-10,NUS,U.S.,Gross Withdrawals,actual,false,125.775065,36.861127,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2024-11,NUS,U.S.,Gross Withdrawals,actual,false,126.572467,37.094823,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2024-12,NUS,U.S.,Gross Withdrawals,actual,false,128.871742,37.768676,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2025-01,NUS,U.S.,Gross Withdrawals,actual,false,126.859871,37.179053,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2025-02,NUS,U.S.,Gross Withdrawals,actual,false,127.834321,37.464637,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2025-03,NUS,U.S.,Gross Withdrawals,actual,false,130.893516,38.361201,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2025-04,NUS,U.S.,Gross Withdrawals,actual,false,130.192367,38.155714,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2025-05,NUS,U.S.,Gross Withdrawals,actual,false,129.795452,38.039389,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2025-06,NUS,U.S.,Gross Withdrawals,actual,false,130.152533,38.14404,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2025-07,NUS,U.S.,Gross Withdrawals,actual,false,129.762161,38.029633,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2025-08,NUS,U.S.,Gross Withdrawals,actual,false,131.167613,38.441531,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2025-09,NUS,U.S.,Gross Withdrawals,actual,false,131.355767,38.496673,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2025-10,NUS,U.S.,Gross Withdrawals,actual,false,130.785323,38.329492,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2025-11,NUS,U.S.,Gross Withdrawals,actual,false,134.336233,39.370164,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2025-12,NUS,U.S.,Gross Withdrawals,actual,false,136.007645,39.860008,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2026-01,NUS,U.S.,Gross Withdrawals,actual,false,131.974484,38.678002,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2026-02,NUS,U.S.,Gross Withdrawals,actual,false,134.0245,39.278804,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),EIA monthly actual
+US,2026-03,NUS,U.S.,Gross Withdrawals,baseline,true,134.540348,39.429984,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-03,NUS,U.S.,Gross Withdrawals,low,true,133.63019,39.163243,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-03,NUS,U.S.,Gross Withdrawals,high,true,135.450507,39.696726,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-04,NUS,U.S.,Gross Withdrawals,baseline,true,135.056196,39.581165,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-04,NUS,U.S.,Gross Withdrawals,low,true,133.235879,39.047681,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-04,NUS,U.S.,Gross Withdrawals,high,true,136.876514,40.114649,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-05,NUS,U.S.,Gross Withdrawals,baseline,true,135.572045,39.732346,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-05,NUS,U.S.,Gross Withdrawals,low,true,132.841569,38.93212,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-05,NUS,U.S.,Gross Withdrawals,high,true,138.302521,40.532571,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-06,NUS,U.S.,Gross Withdrawals,baseline,true,136.087893,39.883526,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-06,NUS,U.S.,Gross Withdrawals,low,true,132.447259,38.816559,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-06,NUS,U.S.,Gross Withdrawals,high,true,139.728527,40.950494,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-07,NUS,U.S.,Gross Withdrawals,baseline,true,136.603741,40.034707,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-07,NUS,U.S.,Gross Withdrawals,low,true,132.052948,38.700998,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-07,NUS,U.S.,Gross Withdrawals,high,true,141.154534,41.368416,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-08,NUS,U.S.,Gross Withdrawals,baseline,true,137.119589,40.185887,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-08,NUS,U.S.,Gross Withdrawals,low,true,131.658638,38.585436,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-08,NUS,U.S.,Gross Withdrawals,high,true,142.580541,41.786338,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-09,NUS,U.S.,Gross Withdrawals,baseline,true,137.635438,40.337068,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-09,NUS,U.S.,Gross Withdrawals,low,true,131.264327,38.469875,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-09,NUS,U.S.,Gross Withdrawals,high,true,144.006548,42.204261,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-10,NUS,U.S.,Gross Withdrawals,baseline,true,138.151286,40.488249,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-10,NUS,U.S.,Gross Withdrawals,low,true,130.870017,38.354314,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-10,NUS,U.S.,Gross Withdrawals,high,true,145.432555,42.622183,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-11,NUS,U.S.,Gross Withdrawals,baseline,true,138.667134,40.639429,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-11,NUS,U.S.,Gross Withdrawals,low,true,130.475707,38.238753,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-11,NUS,U.S.,Gross Withdrawals,high,true,146.858562,43.040106,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-12,NUS,U.S.,Gross Withdrawals,baseline,true,139.182982,40.79061,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-12,NUS,U.S.,Gross Withdrawals,low,true,130.081396,38.123191,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-12,NUS,U.S.,Gross Withdrawals,high,true,148.284569,43.458028,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2027-01,NUS,U.S.,Gross Withdrawals,baseline,true,139.698831,40.94179,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2027-01,NUS,U.S.,Gross Withdrawals,low,true,129.687086,38.00763,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2027-01,NUS,U.S.,Gross Withdrawals,high,true,149.710575,43.875951,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2027-02,NUS,U.S.,Gross Withdrawals,baseline,true,140.214679,41.092971,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2027-02,NUS,U.S.,Gross Withdrawals,low,true,129.292776,37.892069,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2027-02,NUS,U.S.,Gross Withdrawals,high,true,151.136582,44.293873,N9010US2,U.S. Natural Gas Gross Withdrawals (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2021-05,NUS,U.S.,Marketed Production,actual,false,101.87371,29.856313,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2021-06,NUS,U.S.,Marketed Production,actual,false,101.5088,29.749369,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2021-07,NUS,U.S.,Marketed Production,actual,false,102.467968,30.030474,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2021-08,NUS,U.S.,Marketed Production,actual,false,102.771613,30.119463,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2021-09,NUS,U.S.,Marketed Production,actual,false,103.469267,30.323926,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2021-10,NUS,U.S.,Marketed Production,actual,false,105.11229,30.80545,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2021-11,NUS,U.S.,Marketed Production,actual,false,106.2986,31.153124,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2021-12,NUS,U.S.,Marketed Production,actual,false,107.194355,31.415644,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2022-01,NUS,U.S.,Marketed Production,actual,false,103.261677,30.263088,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2022-02,NUS,U.S.,Marketed Production,actual,false,104.249321,30.552538,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2022-03,NUS,U.S.,Marketed Production,actual,false,105.960097,31.053918,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2022-04,NUS,U.S.,Marketed Production,actual,false,107.002733,31.359486,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2022-05,NUS,U.S.,Marketed Production,actual,false,107.076774,31.381185,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2022-06,NUS,U.S.,Marketed Production,actual,false,107.3965,31.474888,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2022-07,NUS,U.S.,Marketed Production,actual,false,108.253097,31.725932,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2022-08,NUS,U.S.,Marketed Production,actual,false,108.955452,31.931772,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2022-09,NUS,U.S.,Marketed Production,actual,false,110.6447,32.426843,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2022-10,NUS,U.S.,Marketed Production,actual,false,110.448065,32.369215,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2022-11,NUS,U.S.,Marketed Production,actual,false,110.586633,32.409826,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2022-12,NUS,U.S.,Marketed Production,actual,false,108.998355,31.944346,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2023-01,NUS,U.S.,Marketed Production,actual,false,111.227871,32.597754,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2023-02,NUS,U.S.,Marketed Production,actual,false,110.789107,32.469165,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2023-03,NUS,U.S.,Marketed Production,actual,false,112.377452,32.934664,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2023-04,NUS,U.S.,Marketed Production,actual,false,111.445933,32.661662,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2023-05,NUS,U.S.,Marketed Production,actual,false,112.374387,32.933766,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2023-06,NUS,U.S.,Marketed Production,actual,false,111.0667,32.55052,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2023-07,NUS,U.S.,Marketed Production,actual,false,111.913871,32.798802,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2023-08,NUS,U.S.,Marketed Production,actual,false,112.594581,32.998298,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2023-09,NUS,U.S.,Marketed Production,actual,false,112.822533,33.065105,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2023-10,NUS,U.S.,Marketed Production,actual,false,112.939387,33.099352,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2023-11,NUS,U.S.,Marketed Production,actual,false,114.663733,33.604709,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2023-12,NUS,U.S.,Marketed Production,actual,false,114.819968,33.650497,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2024-01,NUS,U.S.,Marketed Production,actual,false,111.634968,32.717063,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2024-02,NUS,U.S.,Marketed Production,actual,false,114.711034,33.618571,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2024-03,NUS,U.S.,Marketed Production,actual,false,112.232871,32.892292,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2024-04,NUS,U.S.,Marketed Production,actual,false,111.183333,32.584702,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2024-05,NUS,U.S.,Marketed Production,actual,false,111.35471,32.634927,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2024-06,NUS,U.S.,Marketed Production,actual,false,112.6928,33.027084,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2024-07,NUS,U.S.,Marketed Production,actual,false,114.123645,33.446424,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2024-08,NUS,U.S.,Marketed Production,actual,false,113.061548,33.135154,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2024-09,NUS,U.S.,Marketed Production,actual,false,112.269267,32.902958,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2024-10,NUS,U.S.,Marketed Production,actual,false,113.833581,33.361414,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2024-11,NUS,U.S.,Marketed Production,actual,false,113.852,33.366813,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2024-12,NUS,U.S.,Marketed Production,actual,false,115.93129,33.976194,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2025-01,NUS,U.S.,Marketed Production,actual,false,113.935774,33.391364,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2025-02,NUS,U.S.,Marketed Production,actual,false,114.866643,33.664176,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2025-03,NUS,U.S.,Marketed Production,actual,false,117.910677,34.556297,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2025-04,NUS,U.S.,Marketed Production,actual,false,117.536633,34.446675,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2025-05,NUS,U.S.,Marketed Production,actual,false,117.341065,34.389359,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2025-06,NUS,U.S.,Marketed Production,actual,false,118.233633,34.650946,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2025-07,NUS,U.S.,Marketed Production,actual,false,119.041194,34.887619,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2025-08,NUS,U.S.,Marketed Production,actual,false,119.761161,35.098621,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2025-09,NUS,U.S.,Marketed Production,actual,false,119.598433,35.05093,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2025-10,NUS,U.S.,Marketed Production,actual,false,118.551,34.743957,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2025-11,NUS,U.S.,Marketed Production,actual,false,121.6068,35.639526,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2025-12,NUS,U.S.,Marketed Production,actual,false,122.606871,35.932619,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2026-01,NUS,U.S.,Marketed Production,actual,false,118.876581,34.839376,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2026-02,NUS,U.S.,Marketed Production,actual,false,120.99825,35.461177,N9050US2,U.S. Natural Gas Marketed Production (MMcf),EIA monthly actual
+US,2026-03,NUS,U.S.,Marketed Production,baseline,true,121.509217,35.610927,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-03,NUS,U.S.,Marketed Production,low,true,120.674327,35.366244,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-03,NUS,U.S.,Marketed Production,high,true,122.344108,35.85561,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-04,NUS,U.S.,Marketed Production,baseline,true,122.020184,35.760677,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-04,NUS,U.S.,Marketed Production,low,true,120.350404,35.271312,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-04,NUS,U.S.,Marketed Production,high,true,123.689965,36.250043,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-05,NUS,U.S.,Marketed Production,baseline,true,122.531152,35.910427,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-05,NUS,U.S.,Marketed Production,low,true,120.026481,35.176379,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-05,NUS,U.S.,Marketed Production,high,true,125.035823,36.644476,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-06,NUS,U.S.,Marketed Production,baseline,true,123.042119,36.060178,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-06,NUS,U.S.,Marketed Production,low,true,119.702558,35.081446,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-06,NUS,U.S.,Marketed Production,high,true,126.38168,37.038909,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-07,NUS,U.S.,Marketed Production,baseline,true,123.553086,36.209928,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-07,NUS,U.S.,Marketed Production,low,true,119.378635,34.986513,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-07,NUS,U.S.,Marketed Production,high,true,127.727538,37.433342,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-08,NUS,U.S.,Marketed Production,baseline,true,124.064053,36.359678,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-08,NUS,U.S.,Marketed Production,low,true,119.054711,34.891581,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-08,NUS,U.S.,Marketed Production,high,true,129.073396,37.827775,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-09,NUS,U.S.,Marketed Production,baseline,true,124.575021,36.509428,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-09,NUS,U.S.,Marketed Production,low,true,118.730788,34.796648,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-09,NUS,U.S.,Marketed Production,high,true,130.419253,38.222208,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-10,NUS,U.S.,Marketed Production,baseline,true,125.085988,36.659178,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-10,NUS,U.S.,Marketed Production,low,true,118.406865,34.701715,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-10,NUS,U.S.,Marketed Production,high,true,131.765111,38.616641,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-11,NUS,U.S.,Marketed Production,baseline,true,125.596955,36.808928,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-11,NUS,U.S.,Marketed Production,low,true,118.082942,34.606783,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-11,NUS,U.S.,Marketed Production,high,true,133.110968,39.011073,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-12,NUS,U.S.,Marketed Production,baseline,true,126.107923,36.958678,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-12,NUS,U.S.,Marketed Production,low,true,117.759019,34.51185,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2026-12,NUS,U.S.,Marketed Production,high,true,134.456826,39.405506,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2027-01,NUS,U.S.,Marketed Production,baseline,true,126.61889,37.108428,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2027-01,NUS,U.S.,Marketed Production,low,true,117.435096,34.416917,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2027-01,NUS,U.S.,Marketed Production,high,true,135.802683,39.799939,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2027-02,NUS,U.S.,Marketed Production,baseline,true,127.129857,37.258178,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2027-02,NUS,U.S.,Marketed Production,low,true,117.111173,34.321984,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility
+US,2027-02,NUS,U.S.,Marketed Production,high,true,137.148541,40.194372,N9050US2,U.S. Natural Gas Marketed Production (MMcf),Trailing 12m change +/- 0.5x 24m volatility

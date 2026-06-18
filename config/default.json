@@ -1,0 +1,22 @@
+{
+  "paths": {
+    "provider_csv": "../data/raw/dataproviders.csv",
+    "raw_dir": "../data/raw",
+    "processed_dir": "../data/processed"
+  },
+  "api": {
+    "agsi_base_url": "https://agsi.gie.eu/api",
+    "alsi_base_url": "https://alsi.gie.eu/api",
+    "iip_base_url": "https://iip.gie.eu/api",
+    "eia_base_url": "https://api.eia.gov/v2",
+    "page_size": 300,
+    "eia_page_size": 5000,
+    "calls_per_minute": 55,
+    "eia_calls_per_minute": 55,
+    "timeout_seconds": 45,
+    "max_retries": 3
+  },
+  "analytics": {
+    "seasonal_years": 5
+  }
+}
